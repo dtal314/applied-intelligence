@@ -43,7 +43,7 @@ ul.l li{padding-left:18px;position:relative}ul.l li::before{content:"";position:
 /* top bar */
 .top{position:sticky;top:0;z-index:5;background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
 .top .w{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-block:10px}
-.brand{display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:700;font-size:1.12rem;color:var(--head);white-space:nowrap;line-height:1.05}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:700;font-size:1.12rem;color:var(--head);white-space:nowrap;line-height:1.05}
 .brand small{display:block;font:600 .78rem var(--body);color:var(--mut);letter-spacing:.02em}
 .mark{display:flex;align-items:flex-end;gap:1px;font:800 2rem/1 var(--body);letter-spacing:-.04em}
 .mark i{font-style:normal}.mark i:nth-child(1){color:var(--g)}.mark i:nth-child(2){color:var(--t)}.mark i:nth-child(3){color:var(--o)}
@@ -180,12 +180,15 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .cvs .person{grid-template-columns:120px minmax(0,1fr);gap:18px}.cvs .person img{width:120px}
 .cvs .cv td:first-child{width:7.5em}
 @media (max-width:900px){.cvs{grid-template-columns:minmax(0,1fr)}}
+.g5{display:grid;gap:22px;grid-template-columns:repeat(5,minmax(0,1fr))}
+.pilot.inv{background:var(--band);color:#fff;border-top-color:var(--sun);padding:16px 16px 18px;border-radius:0 0 6px 6px}.pilot.inv h3{color:#fff}.pilot.inv p{color:#d7e8ec}
+@media (max-width:1000px){.g5{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:600px){.g5{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 
 <header class="top"><div class="w">
-  <div class="brand"><span class="mark" aria-hidden="true"><i>S</i><i>D</i><i>i</i></span><span>Studio for Design Intelligence<small>Daniel Tal + Jenn Becker</small></span></div>
+  <a class="brand" href="#lab" aria-label="Studio for Design Intelligence, home"><span class="mark" aria-hidden="true"><i>S</i><i>D</i><i>i</i></span><span>Studio for Design Intelligence<small>Daniel Tal + Jenn Becker</small></span></a>
   <nav aria-label="Pages">
     <a href="#lab">Proposal</a>
     <a href="#plan">30 / 60 / 90</a>
@@ -263,11 +266,12 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
   <div class="band"><div class="w">
     <div class="head"><span class="kick">Built for RVi's practice areas</span><h2>What the plan delivers to each group</h2></div>
-    <div class="g4">
+    <div class="g5">
       <div class="st pilot"><h3>Community Development</h3><p class="mut">NOVA visioning imagery for amenity centers, entries and streetscapes during the pursuit; Charrette site and terrain models for sites like Meridiana and Eastmark in a day.</p></div>
       <div class="st pilot"><h3>Hospitality + Entertainment</h3><p class="mut">NOVA renders and AI animation fast enough to iterate in the client meeting, with the final cut produced by the Studio.</p></div>
       <div class="st pilot"><h3>Public Places</h3><p class="mut">Before and after views, drone capture and AI animation for parks, trails and public meetings, where community buy-in decides the project.</p></div>
       <div class="st pilot"><h3>Campuses + Planning</h3><p class="mut">AI research and proposal writing from day 30, and custom tools for entitlement and plan checks from day 90, each signed off by a qualified professional.</p></div>
+      <div class="st pilot inv"><h3>New Markets</h3><p>Our tools open doors RVi has not walked through yet: using NOVA, Charrette and the Studio for Design Intelligence to reach new clients and new kinds of work in creative ways, from fast visioning for developers to AI-led planning services.</p></div>
     </div>
   </div></div>
 
@@ -286,21 +290,6 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="reel"><iframe src="https://www.youtube-nocookie.com/embed/iYZNCDQbhAQ" title="AI in Professional Practice, ASLA National 2026, full session" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
   </div></div>
 
-  <div class="band"><div class="w">
-    <div class="head"><span class="kick">Who we would work with first</span><h2>A Studio that reports to leadership and serves every region</h2>
-      <p class="lead">We would sit in the Mountain West region under Paul Mills and work across all of RVi's leadership. Names are from RVi's public site.</p></div>
-    <div class="who">
-      <div><b>Ryan Binkowski</b><span>President: AI Implementation Roadmap and budget</span></div>
-      <div><b>Paul Mills</b><span>Regional Vice President, Mountain West: home base and pilot region</span></div>
-      <div><b>Mark Reddie</b><span>Regional Vice President, Southwest</span></div>
-      <div><b>Bill Inman</b><span>Regional Vice President, Midwest</span></div>
-      <div><b>Trent Rush</b><span>Regional Vice President, Central South</span></div>
-      <div><b>Ryan Seacrist</b><span>Regional Vice President, East</span></div>
-      <div><b>Tim Bargainer</b><span>Senior Vice President, Public Places</span></div>
-      <div><b>Alex Fenech and Brett Park</b><span>Vice Presidents, Hospitality + Entertainment</span></div>
-      <div><b>Alexis Crespo and Chris Lalich</b><span>Vice Presidents, Planning and Operations</span></div>
-    </div>
-  </div></div>
 </section>
 
 <!-- ============ 30 60 90 ============ -->
@@ -607,7 +596,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <section class="view" id="v-people">
   <div class="band" style="background:var(--surf)"><div class="w">
-    <div class="head"><span class="kick">Resumes and CVs</span><h1>Who you would be hiring</h1></div>
+    <div class="head"><span class="kick">Resumes and CVs</span></div>
     <div class="cvs">
       <article class="st">
     <div class="person">
@@ -643,7 +632,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <div class="st">
         <h2>Daniel A. Tal, FASLA, RLA</h2>
         <span class="role">Digital Studio Manager and lead of firm-mandated AI research and development</span>
-        <p>Landscape architect, author, software developer and lecturer with 28 years in practice. Elevated to ASLA Fellow in 2020 for leadership in technology. Registered landscape architect in Colorado since 2009. Tech Editor at Large for Landscape Architecture Magazine since 2015. Creator of PlaceMaker, Urban Paint and Charrette.</p>
+        <p>Landscape architect, author, software developer and lecturer with 28 years in practice. Elevated to ASLA Fellow in 2020 for leadership in technology. Registered landscape architect in Colorado since 2009. Creator of PlaceMaker, Urban Paint and Charrette.</p>
       </div>
     </div>
 
@@ -651,7 +640,6 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <table class="cv">
       <tr><td>2020 to now</td><td><b>Confluence</b>, Denver. Digital Studio Manager. Leads firm-mandated AI research and development with Jenn Becker; training, drone and technology implementation across nine offices; built NOVA, the firm's AI rendering app.</td></tr>
       <tr><td>2017 to now</td><td><b>PlaceMaker and Urban Paint</b>. Co-creator and owner of two commercial 3D modeling apps for SketchUp, AutoCAD and Revit.</td></tr>
-      <tr><td>2015 to now</td><td><b>Landscape Architecture Magazine</b>. Tech Editor at Large: about six technology features a year on drones, VR, coding, autonomous vehicles and AI.</td></tr>
       <tr><td>2016 to 2020</td><td><b>DHM Design</b>, Denver. Digital Studio Manager. More than 100 modeling, rendering and drone projects across four offices, plus staff training.</td></tr>
       <tr><td>2014 to 2016</td><td><b>Stanley Consultants</b>, Centennial. Ran the 3D visualization studio for a 1,000-person engineering firm: over 200 projects in 20 months with more than 150 colleagues; project manager on a flood mitigation trail and waterfront park.</td></tr>
       <tr><td>2010 to 2014</td><td><b>Ambit3D</b>, Lakewood. Founder. 3D modeling, animation, design services and software training for firms nationwide.</td></tr>
