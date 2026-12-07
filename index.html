@@ -203,6 +203,8 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .tiles figcaption{font-size:.9rem;color:var(--mut);margin-top:6px;font-weight:600}
 .craft video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:5px;display:block;background:#000}
 @media (max-width:760px){.tiles{grid-template-columns:minmax(0,1fr)}}
+.site-link{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 16px 8px 8px;background:var(--bg);align-self:flex-start}
+.site-link:hover{border-color:var(--acc)}.site-link img{width:150px;height:auto;border-radius:4px;display:block}.site-link b{display:block;color:var(--acc);font-size:1.05rem}.site-link small{color:var(--mut);font-size:.88rem}
 </style>
 </head>
 <body>
@@ -252,7 +254,8 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
   <div class="band"><div class="w">
     <div class="head"><span class="kick">Charrette and automated 3D modeling</span><h2>From a photo or survey to a working 3D model</h2>
-      <p class="lead" style="max-width:none">Charrette and our modeling tools run inside SketchUp and turn the inputs RVi already has into models in hours, not weeks. Below, Charrette builds a downtown Fort Collins hotel from reference photos, floor by floor, in real time.</p></div>
+      <p class="lead" style="max-width:none">Charrette and our modeling tools run inside SketchUp and turn the inputs RVi already has into models in hours, not weeks. Below, Charrette builds a downtown Fort Collins hotel from reference photos, floor by floor, in real time.</p>
+      <a class="site-link" href="https://trycharrette.com" target="_blank" rel="noopener"><img src="media/trycharrette.jpg" alt="The trycharrette.com home page"><span><b>trycharrette.com</b><small>See Charrette, its gallery and pricing</small></span></a></div>
     <figure class="feature" style="margin-bottom:0"><video src="media/charrette-hotel.mp4" poster="media/charrette-hotel.jpg" autoplay loop muted playsinline controls preload="metadata" aria-label="Charrette automatically modeling a four-story hotel in SketchUp"></video><figcaption>Charrette modeling the Fort Collins hotel in SketchUp, sped up</figcaption></figure>
   </div></div>
 
