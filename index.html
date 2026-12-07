@@ -68,6 +68,19 @@ nav a:hover{color:var(--bink)}nav a[aria-current=page]{background:#1f4a3f;color:
 .glance a:last-child{border-right:0;background:var(--surf)}.glance a:hover{background:var(--surf)}
 .glance p{color:var(--mut);font-size:.98rem}
 @media (max-width:900px){.glance{grid-template-columns:minmax(0,1fr)}.glance a{border-right:0;border-bottom:1px solid var(--line)}}
+.hero-img{margin:0}.hero-img img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero-img figcaption{font-size:.86rem;color:var(--bmut);margin-top:10px}
+.agenda td:first-child{width:8em;color:var(--mut);font-weight:600}
+.agenda td:nth-child(2){font-weight:600}
+.agenda tr.ph td{background:var(--band);color:var(--sun);font-family:var(--disp);font-weight:800;font-size:1.05rem;padding:10px 14px;white-space:normal;width:auto}
+.craft{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.craft figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.craft img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block}
+.craft b{display:block;font-family:var(--disp);font-size:1.15rem}.craft span{color:var(--mut);font-size:.96rem}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.strip img{flex:0 0 min(520px,82%);aspect-ratio:16/10;object-fit:cover;border-radius:6px;scroll-snap-align:start}
+@media (max-width:900px){.craft{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.craft{grid-template-columns:minmax(0,1fr)}.agenda tr.ph td{padding-inline-start:14px}.agenda tr.ph td::before{content:none}}
 /* plan */
 .fig{position:relative;background:var(--surf);border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .fig svg{display:block;width:100%;height:auto}
@@ -167,14 +180,11 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="band dark hero"><div class="w">
     <div class="st" style="gap:20px">
       <span class="for">Prepared for Paul Mills and the RVi leadership team</span>
-      <h1>The Studio for Design Intelligence: AI at RVi, rolled out in 90 days and built to last.</h1>
-      <p style="font-size:1.17rem">Fundamentals for every office. NOVA and Charrette in the studios. Custom tools built from RVi's own workflows. Then RVi's own AI platform, built with IT. We have done this for three years inside a nine-office firm, and we would run it for RVi from Colorado, for every region.</p>
+      <h1>The Studio for Design Intelligence: our Boulder 2027 AI curriculum, taught inside RVi in 90 days.</h1>
+      <p style="font-size:1.17rem">Ten sessions, in order: fundamentals for every office, then NOVA and Charrette in the studios, then custom tools from RVi's own workflows, then RVi's own AI platform. And the studio work we have always done keeps going: 3D modeling, rendering, animation and simulation.</p>
       <p class="names">Daniel Tal, FASLA, RLA &nbsp;+&nbsp; Jenn Becker, ASLA</p>
     </div>
-    <div>
-      <div class="reel"><iframe src="https://www.youtube-nocookie.com/embed/iYZNCDQbhAQ" title="AI in Professional Practice, ASLA National 2026, full session" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="eager"></iframe></div>
-      <p class="cap">Our most recent national session: AI in Professional Practice, ASLA National Conference, September 2026, with Kelly Curl of Colorado State University. Full recording, 1 hour 16 minutes.</p>
-    </div>
+    <figure class="hero-img"><img src="media/nova-17.jpg" alt="Evening rendering of a mixed-use courtyard made with NOVA"><figcaption>Rendered in NOVA, our AI rendering app, from a design model.</figcaption></figure>
   </div></div>
 
   <div class="w" style="padding-top:34px">
@@ -187,15 +197,59 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div>
 
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">The plan at a glance</span><h2>Four phases, each with something leadership can judge</h2>
-      <p class="lead">The first 90 days follow the curriculum we built for AI in Practice: Boulder 2027, taught inside RVi and recorded for every office.</p></div>
-    <div class="glance">
-      <a href="#plan"><span class="day">30</span><h3>Fundamentals for everyone</h3><p>AI basics, choosing tools, research and proposal writing, responsible practice. Interim AI policy issued.</p></a>
-      <a href="#plan"><span class="day">60</span><h3>NOVA and Charrette</h3><p>AI rendering and AI 3D modeling taught on live RVi pursuits. A power user in every region.</p></a>
-      <a href="#plan"><span class="day">90</span><h3>Custom tools</h3><p>RVi's workflows ranked for custom tools, the first one delivered, and a year-one roadmap with leadership.</p></a>
-      <a href="#plan"><span class="day">90+</span><h3>RVi's AI platform</h3><p>A firm AI server, Claude and Codex under RVi accounts, custom screens for principals and administration, built with IT.</p></a>
+    <div class="head"><span class="kick">The agenda is the plan</span><h2>Our Boulder 2027 sessions, mapped to RVi's first 90 days</h2>
+      <p class="lead">The same sessions we built for the profession, taught to RVi staff live and recorded for every office, each tied to something RVi gets.</p></div>
+    <table class="stack agenda">
+      <thead><tr><th>When</th><th>Boulder 2027 session</th><th>What RVi gets</th></tr></thead>
+      <tbody>
+        <tr class="ph"><td colspan="3">Days 1 to 30: fundamentals for everyone</td></tr>
+        <tr><td>Week 1 to 2</td><td>1. AI fundamentals: from LLMs to your first useful prompt</td><td>Every office speaks the same plain-language basics</td></tr>
+        <tr><td>Week 2</td><td>2. Choosing tools: chat, deep research and evidence</td><td>RVi's approved AI tool list</td></tr>
+        <tr><td>Week 3</td><td>3. Research, writing and proposals</td><td>Faster RFP responses, narratives and entitlement writing, with review built in</td></tr>
+        <tr><td>Week 4</td><td>4. Responsible practice: policy, data and human review</td><td>RVi's interim AI policy</td></tr>
+        <tr class="ph"><td colspan="3">Days 31 to 60: NOVA and Charrette</td></tr>
+        <tr><td>Week 5 to 6</td><td>5. Image prompting for concepts and renderings, with NOVA</td><td>NOVA pilot on a live community or hospitality pursuit</td></tr>
+        <tr><td>Week 6 to 7</td><td>6. Video prompting and AI animation</td><td>Fast animation for pursuits and public meetings</td></tr>
+        <tr><td>Week 7 to 8</td><td>7. 3D modeling with AI, with Charrette</td><td>Charrette pilot: site, terrain and amenity models in a day</td></tr>
+        <tr class="ph"><td colspan="3">Days 61 to 90: custom tools</td></tr>
+        <tr><td>Week 9 to 10</td><td>8. Coding with AI: from idea to tested small tool</td><td>RVi's tool backlog, ranked, and the first tool delivered</td></tr>
+        <tr><td>Week 11</td><td>9. AI agents: orchestration and supervision</td><td>Power users ready for agent workflows, with checkpoints</td></tr>
+        <tr><td>Week 12</td><td>10. The owner's implementation roadmap</td><td>Year-one plan and budget, agreed with leadership</td></tr>
+        <tr class="ph"><td colspan="3">90 days and beyond</td></tr>
+        <tr><td>Year one</td><td>RVi's own AI platform</td><td>Firm AI server, Claude and Codex under RVi accounts, custom screens for principals and administration, built with IT</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:18px"><a href="#plan">See the full 30 / 60 / 90 plan, with clips from each session</a></p>
+  </div></div>
+
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="head"><span class="kick">The craft keeps going</span><h2>We still do 3D modeling, rendering, animation and simulation</h2>
+      <p class="lead">AI is added to the studio, not swapped for it. Pursuit imagery, final renders, animations and site simulations still come out of the Studio, by hand where it matters and faster with AI where it helps.</p></div>
+    <div class="craft">
+      <figure><img src="media/pf-su30.jpg" alt="SketchUp design model of a waterfront hotel"><figcaption><b>3D modeling</b><span>SketchUp, Revit, Civil 3D and Rhino models for sites, streets, parks and communities, now sped up with Charrette.</span></figcaption></figure>
+      <figure><img src="media/nova-00.jpg" alt="Dusk rendering of a school campus made with NOVA"><figcaption><b>Rendering</b><span>Photoreal and illustrative renders in Lumion and Twinmotion, finished in NOVA for day, dusk, night and snow.</span></figcaption></figure>
+      <figure><img src="media/clip-animation.jpg" alt="Frame from an AI animation of a massing model"><figcaption><b>Animation</b><span>Flythroughs and walkthroughs for pursuits and public meetings, from full renders to quick AI motion.</span></figcaption></figure>
+      <figure><img src="media/anim-telluride.jpg" alt="Drone photogrammetry model of a mountain site"><figcaption><b>Simulation</b><span>Before and after visual simulations, drone-captured 3D site models, terrain and grading studies.</span></figcaption></figure>
     </div>
-    <p style="margin-top:18px"><a href="#plan">See the full 30 / 60 / 90 plan</a></p>
+    <p style="margin-top:18px"><a href="#people">See the 3D portfolio</a></p>
+  </div></div>
+
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">Rendered with NOVA</span><h2>What NOVA puts in RVi's hands from day 31</h2>
+      <p class="lead">Design models and sketches turned into client-ready imagery in minutes per view. Scroll for more.</p></div>
+    <div class="strip" tabindex="0" aria-label="NOVA renderings">
+      <img src="media/nova-01.jpg" alt="NOVA rendering, night landscape walk"><img src="media/nova-21.jpg" alt="NOVA rendering, plaza at dusk"><img src="media/nova-08.jpg" alt="NOVA rendering, aerial of mixed-use"><img src="media/nova-13.jpg" alt="NOVA rendering, healing garden"><img src="media/nova-23.jpg" alt="NOVA rendering, streetcar at night"><img src="media/nova-19.jpg" alt="NOVA rendering, snowy park"><img src="media/nova-05.jpg" alt="NOVA rendering, riverwalk"><img src="media/nova-16.jpg" alt="NOVA rendering, sanctuary aerial"><img src="media/nova-24.jpg" alt="NOVA rendering, sketch-style plaza"><img src="media/nova-09.jpg" alt="NOVA rendering, winter building"><img src="media/nova-15.jpg" alt="NOVA rendering, building at sunset"><img src="media/nova-20.jpg" alt="NOVA rendering, modern house">
+    </div>
+  </div></div>
+
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">Built for RVi's practice areas</span><h2>What the plan delivers to each group</h2></div>
+    <div class="g4">
+      <div class="st pilot"><h3>Community Development</h3><p class="mut">NOVA visioning imagery for amenity centers, entries and streetscapes during the pursuit; Charrette site and terrain models for sites like Meridiana and Eastmark in a day.</p></div>
+      <div class="st pilot"><h3>Hospitality + Entertainment</h3><p class="mut">NOVA renders and AI animation fast enough to iterate in the client meeting, with the final cut produced by the Studio.</p></div>
+      <div class="st pilot"><h3>Public Places</h3><p class="mut">Before and after views, drone capture and AI animation for parks, trails and public meetings, where community buy-in decides the project.</p></div>
+      <div class="st pilot"><h3>Campuses + Planning</h3><p class="mut">AI research and proposal writing from day 30, and custom tools for entitlement and plan checks from day 90, each signed off by a qualified professional.</p></div>
+    </div>
   </div></div>
 
   <div class="band" style="background:var(--surf)"><div class="w">
@@ -208,41 +262,12 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     </div>
   </div></div>
 
+  <div class="band dark"><div class="w g2" style="align-items:center">
+    <div class="st" style="gap:14px"><span class="kick">Hear it from us</span><h2>AI in Professional Practice, ASLA National 2026</h2><p>Our most recent national session, with Kelly Curl of Colorado State University: the same ideas the curriculum teaches. Full recording, 1 hour 16 minutes.</p><p><a href="https://dtal314.github.io/ai-in-practice-boulder-2027/">See the Boulder 2027 draft program</a></p></div>
+    <div class="reel"><iframe src="https://www.youtube-nocookie.com/embed/iYZNCDQbhAQ" title="AI in Professional Practice, ASLA National 2026, full session" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+  </div></div>
+
   <div class="band"><div class="w">
-    <div class="g2" style="align-items:start">
-      <div class="head" style="margin:0">
-        <span class="kick">Why RVi, why now</span>
-        <h2>RVi designs with data. The next step is AI that every studio can use.</h2>
-      </div>
-      <div class="st" style="gap:14px">
-        <p>RVi says its design is grounded in data and led by creativity. With offices in nine states, four practice areas and a strong visioning and brand design service, RVi has exactly the kind of repeatable, image-heavy, deadline-driven work where AI pays back fastest: community visioning, entitlement packages, amenity design, park and campus concepts, and the pursuit imagery that wins them.</p>
-        <p>RVi's public site does not yet show a named AI program. We read that as an opening, to be tested in the first 30 days with the people already leading technology at RVi.</p>
-      </div>
-    </div>
-  </div></div>
-
-  <div class="band" style="background:var(--surf)"><div class="w">
-    <div class="head"><span class="kick">Built for RVi's practice areas</span><h2>What the plan delivers to each group</h2></div>
-    <div class="g4">
-      <div class="st pilot"><h3>Community Development</h3><p class="mut">NOVA visioning imagery for amenity centers, entries and streetscapes during the pursuit; Charrette site and terrain models for sites like Meridiana and Eastmark in a day.</p></div>
-      <div class="st pilot"><h3>Hospitality + Entertainment</h3><p class="mut">NOVA renders and AI animation fast enough to iterate in the client meeting, with the final cut produced by the Studio.</p></div>
-      <div class="st pilot"><h3>Public Places</h3><p class="mut">Before and after views, drone capture and AI animation for parks, trails and public meetings, where community buy-in decides the project.</p></div>
-      <div class="st pilot"><h3>Campuses + Planning</h3><p class="mut">AI research and proposal writing from day 30, and custom tools for entitlement and plan checks from day 90, each signed off by a qualified professional.</p></div>
-    </div>
-  </div></div>
-
-  <div class="band"><div class="w g2" style="align-items:start">
-    <div class="head" style="margin:0"><span class="kick">What leadership sees</span><h2>A monthly picture of AI at RVi</h2></div>
-    <ul class="l">
-      <li>Labor impact: hours saved or shifted, by task and role</li>
-      <li>Level of adoption, and where adoption is missing</li>
-      <li>Who is adopting, and what they are doing with it</li>
-      <li>Who can help build RVi's own tools</li>
-      <li>Risk: tools reviewed for client data, copyright and licensure</li>
-    </ul>
-  </div></div>
-
-  <div class="band" style="background:var(--surf)"><div class="w">
     <div class="head"><span class="kick">Who we would work with first</span><h2>A Studio that reports to leadership and serves every region</h2>
       <p class="lead">We would sit in the Mountain West region under Paul Mills and work across all of RVi's leadership. Names are from RVi's public site.</p></div>
     <div class="who">
@@ -257,17 +282,12 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <div><b>Alexis Crespo and Chris Lalich</b><span>Vice Presidents, Planning and Operations</span></div>
     </div>
   </div></div>
-
-  <div class="band dark"><div class="w g2" style="align-items:center">
-    <div class="st" style="gap:14px"><span class="kick">Our stage, RVi's voice</span><h2>AI in Practice: Boulder 2027</h2><p>The same curriculum that drives the 30 / 60 / 90 plan, taught to the profession over two days: AI fundamentals, image and video generation, 3D modeling with AI, custom tools, liability and firm strategy.</p></div>
-    <div class="st" style="gap:14px"><p>RVi people would be on that stage and in that room, alongside our talks at ASLA, CLARB and Trimble. RVi is seen leading AI in landscape architecture, not following it.</p><p><a href="https://dtal314.github.io/ai-in-practice-boulder-2027/">See the draft program</a></p></div>
-  </div></div>
 </section>
 
 <!-- ============ 30 60 90 ============ -->
 <section class="view" id="v-plan">
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">The 30 / 60 / 90 plan</span><h1>How the Studio for Design Intelligence rolls out at RVi</h1>
+    <div class="head"><h1>Studio for Design Intelligence</h1>
       <p class="lead">The plan follows the curriculum we built for AI in Practice: Boulder 2027, taught in order inside RVi. Fundamentals for everyone first, then RVi's new apps, NOVA and Charrette, then custom tools built from RVi's own workflows. Each session is recorded so every office, in every time zone, can take it.</p></div>
     <div class="fig">
       <svg viewBox="0 0 1000 400" role="img" aria-label="Phasing plan. Days 1 to 30 fundamentals for everyone, days 31 to 60 NOVA and Charrette, days 61 to 90 custom tools and the firm roadmap, then year one.">
