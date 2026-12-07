@@ -183,6 +183,13 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .g5{display:grid;gap:22px;grid-template-columns:repeat(5,minmax(0,1fr))}
 .pilot.inv{background:var(--band);color:#fff;border-top-color:var(--sun);padding:16px 16px 18px;border-radius:0 0 6px 6px}.pilot.inv h3{color:#fff}.pilot.inv p{color:#d7e8ec}
 @media (max-width:1000px){.g5{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:600px){.g5{grid-template-columns:minmax(0,1fr)}}
+.proc{display:flex;align-items:center;gap:10px;margin-bottom:22px}.proc figure{flex:1;margin:0}
+.proc img,.trio img,.ui img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:5px;display:block;background:#fff;border:1px solid var(--line)}
+.proc figcaption,.trio figcaption,.ui figcaption{font-size:.9rem;color:var(--mut);margin-top:6px;font-weight:600}
+.arr{font-size:1.8rem;color:var(--sun);flex:none}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio figure,.ui figure{margin:0}
+.ui{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:26px}.ui img{aspect-ratio:2/1}
+@media (max-width:760px){.proc{flex-direction:column}.arr{transform:rotate(90deg)}.proc figure{width:100%}.trio,.ui{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -219,7 +226,21 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div>
 
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">30 / 60 / 90</span><h2>RVi's first 90 days, session by session</h2>
+    <div class="head"><span class="kick">Charrette and automated 3D modeling</span><h2>From a photo or survey to a working 3D model</h2>
+      <p class="lead" style="max-width:none">Charrette and our modeling tools run inside SketchUp and turn the inputs RVi already has into models in hours, not weeks: a building photo becomes a measured elevation and a 3D model, contours become terrain with paths and grading, and whole city blocks arrive as context.</p></div>
+    <div class="proc"><figure><img src="media/auto-1.jpg" alt="Photo of a mixed-use building at dusk" loading="lazy"><figcaption>1. Photo</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/auto-2.jpg" alt="Elevation linework traced from the photo" loading="lazy"><figcaption>2. Traced elevation</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/auto-3.jpg" alt="Elevation with materials applied" loading="lazy"><figcaption>3. Material elevation</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/auto-4.jpg" alt="Finished 3D SketchUp model of the building" loading="lazy"><figcaption>4. 3D model</figcaption></figure></div>
+    <div class="trio"><figure><img src="media/auto-terrain-1.jpg" alt="Terrain model generated from contours in SketchUp" loading="lazy"><figcaption>Terrain from contours</figcaption></figure><figure><img src="media/auto-terrain-2.jpg" alt="Path cut into a terrain model with grading" loading="lazy"><figcaption>Paths and grading on terrain</figcaption></figure><figure><img src="media/auto-city.jpg" alt="3D city model generated for context" loading="lazy"><figcaption>City context in minutes</figcaption></figure></div>
+  </div></div>
+
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="head"><span class="kick">NOVA</span><h2>Our AI rendering app, built for designers</h2>
+      <p class="lead" style="max-width:none">NOVA takes a SketchUp view, reads every material and object, and renders it as day, dusk, night or snow while keeping the design exactly as drawn. Staff pick a view, a time of day and a season; the Studio sets the standards.</p></div>
+    <div class="ui"><figure><img src="media/nova-ui-1.jpg" alt="NOVA interface with a site plan aerial and render options" loading="lazy"><figcaption>Choose a view and style</figcaption></figure><figure><img src="media/nova-ui-2.jpg" alt="NOVA interface showing a street-level render" loading="lazy"><figcaption>Render the design as drawn</figcaption></figure><figure><img src="media/nova-ui-3.jpg" alt="NOVA interface showing a rainy evening version" loading="lazy"><figcaption>Change weather and season</figcaption></figure><figure><img src="media/nova-ui-4.jpg" alt="NOVA interface showing a night version" loading="lazy"><figcaption>Change time of day</figcaption></figure></div>
+    <div class="proc"><figure><img src="media/nova-step-1.jpg" alt="SketchUp model view of a school entry" loading="lazy"><figcaption>1. SketchUp view</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/nova-step-2.jpg" alt="Color-coded material map made by NOVA" loading="lazy"><figcaption>2. NOVA reads the model</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/nova-step-3.jpg" alt="NOVA dusk render of the school entry" loading="lazy"><figcaption>3. Finished render</figcaption></figure></div>
+  </div></div>
+
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">30 / 60 / 90</span><h2>RVi's first 90 days</h2>
       <p class="lead">Ten sessions, taught to RVi staff live and recorded for every office, each tied to something RVi gets.</p></div>
     <table class="stack agenda">
       <thead><tr><th>When</th><th>Session</th><th>What RVi gets</th></tr></thead>
@@ -697,12 +718,12 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" aria-label="Close">&times;</button><button class="pv" aria-label="Previous image">&#8249;</button><img alt=""><p></p><button class="nx" aria-label="Next image">&#8250;</button></div>
 <script>
 (()=>{const lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('p');let set=[],i=0,last=null;
-const big=src=>/media\/(nova-\d+|infra-\d+|dam-\d+|pf-(su|tw)\d+)\.jpg$/.test(src)?src.replace('media/','media/big/'):src;
+const big=src=>/media\/(nova-\d+|nova-ui-\d|nova-step-\d|auto-[a-z0-9-]+|infra-\d+|dam-\d+|pf-(su|tw)\d+)\.jpg$/.test(src)?src.replace('media/','media/big/'):src;
 const show=()=>{const t=set[i];im.src=big(t.getAttribute('src'));im.alt=t.alt;cap.textContent=t.alt+'  ('+(i+1)+' of '+set.length+')';};
-const open=t=>{const g=t.closest('.gallery,.strip,.craft,.pf-lead')||t.parentElement;set=[...g.querySelectorAll('img')];i=set.indexOf(t);last=t;show();lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus();};
+const open=t=>{const g=t.closest('.gallery,.strip,.craft,.pf-lead,.proc,.trio,.ui')||t.parentElement;set=[...g.querySelectorAll('img')];i=set.indexOf(t);last=t;show();lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus();};
 const close=()=>{lb.classList.remove('on');document.body.style.overflow='';im.removeAttribute('src');if(last)last.focus();};
 const step=d=>{i=(i+d+set.length)%set.length;show();};
-document.querySelectorAll('#v-design img, .strip img, .craft img').forEach(t=>{t.classList.add('zoomable');t.tabIndex=0;t.addEventListener('click',()=>open(t));t.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(t);}});});
+document.querySelectorAll('#v-design img, .strip img, .craft img, .proc img, .trio img, .ui img').forEach(t=>{t.classList.add('zoomable');t.tabIndex=0;t.addEventListener('click',()=>open(t));t.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(t);}});});
 lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=()=>step(-1);lb.querySelector('.nx').onclick=()=>step(1);
 lb.addEventListener('click',e=>{if(e.target===lb)close();});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
