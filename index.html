@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Lab</title>
+<meta name="claude:search" content="A private proposal website titled The AI Lab, addressed to the leadership of a landscape architecture and planning firm. It sets out a 30, 60, 90 day plan for standing up a firm-wide AI program, shows tools, videos and talks as proof, lists the terms the two candidates are seeking, and carries both full resumes. Tabbed pages with a phasing-plan graphic, video clips and CV tables in deep green and white.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* VOICE: direct, senior, addressed to RVi leadership; a proposal, not a brochure.
+   IDEA: a landscape architect's phasing plan. The 30/60/90 is drawn as parcels built out in phases.
+   PICTURE: our own work on video up top; the phasing plan on the plan tab.
+   COLOUR and TYPE: deep evergreen bands, white ground, one sun-gold accent; Archivo condensed heads, Source Sans body.
+   LAYOUT: sticky tab bar, one view per tab, wide single column with paired splits. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0c1714);--surf:light-dark(#f2f6f4,#13221e);--ink:light-dark(#122520,#e8f0ec);--mut:light-dark(#4f625c,#9db3ab);
+  --line:light-dark(#d5e0db,#28403a);--band:#12352d;--band2:#0d2822;--bink:#eef5f1;--bmut:#a9c6bb;--acc:light-dark(#0f6a52,#5fcaa5);--sun:#f0a531;
+  --disp:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Source Sans 3","Segoe UI",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);margin:0;text-wrap:balance;font-stretch:88%}
+h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.04;font-weight:800}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.08;font-weight:750}
+h3{font-size:1.15rem;line-height:1.25;font-weight:700}
+p{margin:0;max-width:68ch}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.w{max-width:1200px;margin:0 auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(36px,5vw,72px)}
+.dark{background:var(--band);color:var(--bink)}.dark p,.dark .mut{color:var(--bmut)}.dark a{color:var(--sun)}
+.mut{color:var(--mut)}.lead{font-size:1.18rem;color:var(--mut)}
+.head{display:flex;flex-direction:column;gap:12px;margin-bottom:30px}
+.kick{font-weight:600;color:var(--acc);font-size:.98rem}.dark .kick{color:var(--sun)}
+.g2,.g3,.g4{display:grid;gap:26px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.st{display:flex;flex-direction:column;gap:10px}
+ul.l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+ul.l li{padding-left:18px;position:relative}ul.l li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--sun)}
+/* top bar */
+.top{position:sticky;top:0;z-index:5;background:var(--band2);color:var(--bink);border-bottom:1px solid #1f4a3f}
+.top .w{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-block:10px}
+.brand{font-family:var(--disp);font-weight:800;font-size:1.2rem;font-stretch:85%;white-space:nowrap}
+.brand span{color:var(--sun)}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{color:var(--bmut);text-decoration:none;padding:10px 12px;border-radius:4px;font-weight:600;font-size:.98rem;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--bink)}nav a[aria-current=page]{background:#1f4a3f;color:#fff}
+.view{display:none}.view.on{display:block}
+/* hero */
+.hero .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px;align-items:center}
+.for{display:inline-block;background:var(--sun);color:#1b1505;font-weight:700;padding:5px 12px;border-radius:3px;font-size:.92rem;align-self:flex-start}
+.reel{position:relative;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.reel video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.cap{font-size:.86rem;color:var(--bmut);margin-top:10px}
+.names{font-family:var(--disp);font-weight:650;font-size:1.1rem;color:var(--bink)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:20px 14px;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--disp);font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;color:var(--acc);line-height:1;font-stretch:80%}
+.stats span{font-size:.92rem;color:var(--mut)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:6px;padding:22px}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.who div{padding:16px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.who b{display:block;font-family:var(--disp)}.who span{font-size:.93rem;color:var(--mut)}
+/* plan */
+.fig{position:relative;background:var(--surf);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.fig svg{display:block;width:100%;height:auto}
+.phase{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:28px}
+.phase>div{padding:24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.phase>div:last-child{border-right:0}
+.day{font-family:var(--disp);font-weight:800;font-stretch:78%;font-size:3.2rem;line-height:1;color:var(--acc)}
+.out{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:.96rem}.out b{display:block;font-size:.85rem;color:var(--mut)}
+.pilot{border-top:4px solid var(--sun);padding-top:14px}
+table{width:100%;border-collapse:collapse;font-size:.98rem}
+th{text-align:left;font-size:.88rem;color:var(--mut);font-weight:600;padding:8px 12px 8px 0;border-bottom:2px solid var(--line)}
+td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+/* work */
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vids figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.vids video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000;border-radius:5px;display:block}
+.vids figcaption{font-size:.95rem}.vids figcaption b{display:block;font-family:var(--disp)}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.tools div{padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.host{font-size:.85rem;color:var(--mut);font-weight:600}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.shots img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:5px;border:1px solid var(--line);display:block;background:#fff}
+/* terms */
+.ask{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.ask div{padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.ask .n{font-family:var(--disp);font-weight:800;color:var(--sun);font-size:1.4rem;line-height:1}
+.give{border-left:4px solid var(--acc);padding-left:18px}
+/* people */
+.person{display:grid;grid-template-columns:170px minmax(0,1fr);gap:26px;align-items:start}
+.person img{width:170px;aspect-ratio:4/5;object-fit:cover;border-radius:5px;display:block}
+.role{color:var(--mut);font-weight:600}
+.cv td:first-child{width:9.5em;color:var(--mut);font-weight:400;white-space:normal}
+.cv b{font-family:var(--disp)}
+.sub{margin:40px 0 10px}
+footer{padding-block:28px;font-size:.88rem;color:var(--bmut);background:var(--band2)}
+footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media (max-width:900px){
+  .hero .w,.g2,.g3,.g4,.phase,.vids,.tools,.shots,.ask,.who{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats div:nth-child(3){border-right:0}
+  .phase>div{border-right:0;border-bottom:1px solid var(--line)}
+  nav{margin-left:0;width:100%}
+}
+@media (max-width:600px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border-right:1px solid var(--line)!important}
+  .person{grid-template-columns:96px minmax(0,1fr)}.person img{width:96px}
+  table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut);font-weight:600}
+  .cv td:first-child{width:6.5em}
+}
+@media (prefers-reduced-motion:reduce){.reel video{display:none}.reel{background:url(media/hero-reel.jpg) center/cover;aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="w">
+  <div class="brand">The <span>AI</span> Lab</div>
+  <nav aria-label="Pages">
+    <a href="#lab">The proposal</a>
+    <a href="#plan">30 / 60 / 90</a>
+    <a href="#work">The work</a>
+    <a href="#terms">What we are looking for</a>
+    <a href="#people">Resumes</a>
+  </nav>
+</div></header>
+
+<!-- ============ THE PROPOSAL ============ -->
+<main>
+<section class="view" id="v-lab">
+  <div class="band dark hero"><div class="w">
+    <div class="st" style="gap:20px">
+      <span class="for">Prepared for Paul Mills and the RVi leadership team</span>
+      <h1>The AI Lab: a working AI program for RVi, ready on day one.</h1>
+      <p style="font-size:1.17rem">For three years a landscape architecture firm has funded us to research, build and deploy AI across nine offices. We would like to bring that program, its tools and its national profile to RVi, and run it from Colorado for every region.</p>
+      <p class="names">Daniel Tal, FASLA, RLA &nbsp;+&nbsp; Jenn Becker, ASLA</p>
+    </div>
+    <div>
+      <div class="reel"><video src="media/hero-reel-v3.mp4" poster="media/hero-reel.jpg" autoplay muted loop playsinline aria-label="Reel of AI-generated site models, flyovers and renders"></video></div>
+      <p class="cap">Our own AI work: flyovers, massing to render, and an editable Central Park model built from one prompt. Clips from our ASLA 2026 national session.</p>
+    </div>
+  </div></div>
+
+  <div class="w" style="padding-top:34px">
+    <div class="stats">
+      <div><b>3 yrs</b><span>firm-funded AI research and development</span></div>
+      <div><b>30</b><span>working proofs of concept in 30 days</span></div>
+      <div><b>17</b><span>national AI talks and articles, 2024 to 2026</span></div>
+      <div><b>13</b><span>drone pilots managed across 9 offices</span></div>
+      <div><b>3</b><span>Wiley books on design technology</span></div>
+      <div><b>28</b><span>years in landscape architecture practice</span></div>
+    </div>
+  </div>
+
+  <div class="band"><div class="w">
+    <div class="g2" style="align-items:start">
+      <div class="head" style="margin:0">
+        <span class="kick">Why RVi, why now</span>
+        <h2>RVi designs with data. The next step is AI that every studio can use.</h2>
+      </div>
+      <div class="st" style="gap:14px">
+        <p>RVi says its design is grounded in data and led by creativity. With offices in nine states, four practice areas and a strong visioning and brand design service, RVi has exactly the kind of repeatable, image-heavy, deadline-driven work where AI pays back fastest: community visioning, entitlement packages, amenity design, park and campus concepts, and the pursuit imagery that wins them.</p>
+        <p>RVi's public site does not yet show a named AI program. We read that as an opening, to be tested in the first 30 days with the people already leading technology at RVi. Firms that set their AI standards, tools and story in 2027 will shape how their clients see the work.</p>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="head"><span class="kick">What The AI Lab is</span><h2>One small team, three jobs, every region</h2></div>
+    <div class="g3">
+      <div class="st card"><h3>Research</h3><ul class="l"><li>Test what is real and what is hype, every week</li><li>A monthly AI briefing to the president and regional vice presidents</li><li>Vendor and startup evaluations before RVi spends a dollar</li></ul></div>
+      <div class="st card"><h3>Build</h3><ul class="l"><li>Custom tools for RVi workflows, delivered in weeks</li><li>AI rendering, site modeling, plan and document review</li><li>Our existing tool library, available to RVi from the first day</li></ul></div>
+      <div class="st card"><h3>Adopt</h3><ul class="l"><li>Training for every studio, online and in person</li><li>A power user in each region</li><li>A responsible-use policy tied to licensure, liability and client data</li></ul></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">Built for RVi's practice areas</span><h2>Where the Lab earns its keep</h2></div>
+    <div class="g4">
+      <div class="st pilot"><h3>Community Development</h3><p class="mut">Master planned community visioning, amenity centers and phasing imagery produced during the pursuit, with terrain and context modeled in hours for sites like Meridiana and Eastmark.</p></div>
+      <div class="st pilot"><h3>Hospitality + Entertainment</h3><p class="mut">Concept renders and short animations fast enough to iterate in the client meeting, for resorts, outdoor hospitality and destination work.</p></div>
+      <div class="st pilot"><h3>Public Places</h3><p class="mut">Before and after views, drone capture and clear visuals for parks, trails and public meetings, where community buy-in decides the project.</p></div>
+      <div class="st pilot"><h3>Campuses + Planning</h3><p class="mut">AI-assisted research, code review, entitlement writing and drawing QA, each with a qualified professional signing off.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="head"><span class="kick">Who we would work with first</span><h2>A Lab that reports to leadership and serves every region</h2>
+      <p class="lead">We would sit in the Mountain West region under Paul Mills and work across all of RVi's leadership. Names are from RVi's public site.</p></div>
+    <div class="who">
+      <div><b>Ryan Binkowski</b><span>President: firm-wide roadmap and budget</span></div>
+      <div><b>Paul Mills</b><span>Regional Vice President, Mountain West: Lab home and pilot region</span></div>
+      <div><b>Mark Reddie</b><span>Regional Vice President, Southwest</span></div>
+      <div><b>Bill Inman</b><span>Regional Vice President, Midwest</span></div>
+      <div><b>Trent Rush</b><span>Regional Vice President, Central South</span></div>
+      <div><b>Ryan Seacrist</b><span>Regional Vice President, East</span></div>
+      <div><b>Tim Bargainer</b><span>Senior Vice President, Public Places</span></div>
+      <div><b>Alex Fenech and Brett Park</b><span>Vice Presidents, Hospitality + Entertainment</span></div>
+      <div><b>Alexis Crespo and Chris Lalich</b><span>Vice Presidents, Planning and Operations</span></div>
+    </div>
+  </div></div>
+
+  <div class="band dark"><div class="w g2" style="align-items:center">
+    <div class="st" style="gap:14px"><span class="kick">Our stage, RVi's voice</span><h2>AI in Practice: Boulder 2027</h2><p>We are organizing a two-day working conference for design professionals: sessions on AI fundamentals, image and video generation, 3D modeling with AI, custom tools, liability and firm strategy.</p></div>
+    <div class="st" style="gap:14px"><p>RVi people would be on that stage and in that room, alongside our talks at ASLA, CLARB and Trimble. The Lab makes RVi visible as a leader in AI for the profession, not a follower.</p><p><a href="https://dtal314.github.io/ai-in-practice-boulder-2027/">See the draft program</a></p></div>
+  </div></div>
+</section>
+
+<!-- ============ 30 60 90 ============ -->
+<section class="view" id="v-plan">
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">Implementation plan</span><h1>The first 90 days at RVi</h1>
+      <p class="lead">Built like a phasing plan: each phase stands on its own, and each ends with something leadership can read, judge and fund.</p></div>
+    <div class="fig">
+      <svg viewBox="0 0 1000 400" role="img" aria-label="Phasing plan graphic. Phase 30 listen and baseline, phase 60 pilot on live work, phase 90 scale to every region, then year one.">
+        <defs>
+          <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#0f6a52" stroke-width="2" opacity=".35"/></pattern>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12352d"/><stop offset="1" stop-color="#1c4a3e"/></linearGradient>
+        </defs>
+        <rect width="1000" height="400" fill="url(#sky)"/>
+        <path d="M0 330 C180 300 320 345 500 322 S820 300 1000 318 L1000 400 L0 400Z" fill="#0d2822"/>
+        <path d="M40 360 C260 330 420 368 620 346 S900 330 980 340" fill="none" stroke="#f0a531" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+        <g font-family="Archivo, Arial Narrow, sans-serif" font-weight="800">
+          <path d="M60 300 L230 300 L250 120 L80 140Z" fill="#2c6b5a" stroke="#cfe6dc" stroke-width="2"/>
+          <path d="M60 300 L230 300 L250 120 L80 140Z" fill="url(#hatch)"/>
+          <text x="150" y="235" text-anchor="middle" font-size="76" fill="#ffffff">30</text>
+          <text x="150" y="272" text-anchor="middle" font-size="19" font-weight="600" fill="#cfe6dc">Listen + baseline</text>
+          <path d="M270 300 L470 300 L490 90 L290 110Z" fill="#3f8d6f" stroke="#cfe6dc" stroke-width="2"/>
+          <text x="380" y="220" text-anchor="middle" font-size="76" fill="#ffffff">60</text>
+          <text x="380" y="258" text-anchor="middle" font-size="19" font-weight="600" fill="#e6f3ed">Pilot on live work</text>
+          <path d="M510 300 L730 300 L750 60 L530 80Z" fill="#58b08a" stroke="#e6f3ed" stroke-width="2"/>
+          <text x="630" y="205" text-anchor="middle" font-size="76" fill="#0d2822">90</text>
+          <text x="630" y="243" text-anchor="middle" font-size="19" font-weight="600" fill="#0d2822">Scale to every region</text>
+          <path d="M770 300 L950 300 L960 40 L790 56Z" fill="none" stroke="#f0a531" stroke-width="3" stroke-dasharray="10 8"/>
+          <text x="868" y="190" text-anchor="middle" font-size="60" fill="#f0a531">365</text>
+          <text x="868" y="228" text-anchor="middle" font-size="19" font-weight="600" fill="#f0a531">Year one</text>
+        </g>
+        <g fill="#f0a531"><circle cx="150" cy="318" r="7"/><circle cx="380" cy="318" r="7"/><circle cx="630" cy="318" r="7"/><circle cx="868" cy="318" r="7"/></g>
+      </svg>
+    </div>
+
+    <div class="phase">
+      <div>
+        <span class="day">30</span><h3>Listen and baseline</h3>
+        <ul class="l">
+          <li>Meet the president and all five regional vice presidents; agree on what success looks like</li>
+          <li>Interview studio leads and production staff in each region, starting in Denver and Fort Collins</li>
+          <li>Audit software, licenses, data policy and the AI staff already use on their own</li>
+          <li>Pick three workflows where RVi is losing the most hours</li>
+          <li>Issue interim responsible-use guidance so nobody is guessing</li>
+          <li>With RVi IT, clear each tool for security and client data before it touches a live project</li>
+        </ul>
+        <p class="out"><b>Leadership receives</b>An AI baseline report and a one-year roadmap</p>
+      </div>
+      <div>
+        <span class="day">60</span><h3>Pilot on live RVi work</h3>
+        <ul class="l">
+          <li>Three pilots on real projects and pursuits (below), measured in hours and outcomes</li>
+          <li>AI fundamentals session for all staff, online across nine states</li>
+          <li>Name and coach one power user in each region</li>
+          <li>Deliver the first custom tool built for an RVi need</li>
+          <li>Go or no-go threshold for each pilot agreed with leadership before it starts</li>
+        </ul>
+        <p class="out"><b>Leadership receives</b>Pilot results with time saved, cost and quality measured</p>
+      </div>
+      <div>
+        <span class="day">90</span><h3>Scale and standardize</h3>
+        <ul class="l">
+          <li>Roll the pilots that worked out to every region</li>
+          <li>Publish the RVi AI policy and a review ladder matched to risk</li>
+          <li>Open a shared tool and prompt library for all studios</li>
+          <li>Start the monthly AI briefing to leadership</li>
+          <li>Tell the story: an RVi Insights series and conference talks</li>
+        </ul>
+        <p class="out"><b>Leadership receives</b>The RVi AI playbook, a year-one plan and a budget</p>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="head"><span class="kick">Days 31 to 60</span><h2>Three pilots, chosen for RVi's work</h2><p class="lead">Final picks come out of the first 30 days. These are where we would start.</p></div>
+    <div class="g3">
+      <div class="st pilot"><h3>1. Visioning imagery in hours</h3><p class="mut">AI rendering on a live community or hospitality pursuit: amenity center, entry feature, streetscape. Measured against the current render turnaround and cost.</p></div>
+      <div class="st pilot"><h3>2. Site and terrain modeling</h3><p class="mut">Context, terrain and massing for a new master planned community site, built with our modeling tools in a day instead of a week.</p></div>
+      <div class="st pilot"><h3>3. Plan and document review</h3><p class="mut">AI checks on planting plans, entitlement packages and construction sets for missing notes and errors, before a reviewer signs off.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">How leadership keeps score</span><h2>Measures we would report every month</h2></div>
+    <table class="stack">
+      <thead><tr><th>Measure</th><th>What we track</th><th>Day 90 target</th></tr></thead>
+      <tbody>
+        <tr><td>Adoption</td><td>Staff using approved AI tools on billable work</td><td>Every region active, a power user in each</td></tr>
+        <tr><td>Time</td><td>Hours saved on render, modeling and review tasks in the pilots</td><td>Each pilot meets the threshold set before it started, or is stopped</td></tr>
+        <tr><td>Pursuits</td><td>Imagery delivered before interview or submittal</td><td>Lab support on live pursuits in two regions</td></tr>
+        <tr><td>Risk</td><td>Tools reviewed for client data, copyright and licensure</td><td>Written policy, review ladder, tool register</td></tr>
+        <tr><td>Profile</td><td>Talks, articles and Insights posts naming RVi</td><td>First RVi AI story published</td></tr>
+      </tbody>
+    </table>
+  </div></div>
+
+  <div class="band dark"><div class="w">
+    <div class="head"><span class="kick">After day 90</span><h2>Year one</h2></div>
+    <div class="g3">
+      <div class="st"><h3>Tools for each practice area</h3><p>Community Development, Hospitality + Entertainment, Public Places, and Campuses + Planning each get a tool built around how that group actually works.</p></div>
+      <div class="st"><h3>AI visioning as a service</h3><p>AI-assisted visioning sessions offered to RVi clients as part of Visioning + Brand Design, priced and delivered by the studios.</p></div>
+      <div class="st"><h3>A national voice</h3><p>RVi on the program at AI in Practice: Boulder 2027, ASLA and industry events, with RVi staff presenting their own results.</p></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ THE WORK ============ -->
+<section class="view" id="v-work">
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">Proof</span><h1>What we have built and put in people's hands</h1>
+      <p class="lead">Neither of us is a trained programmer. We direct AI to write the code, then test every tool on real projects, with written tests, version control and RVi IT review before anything is deployed. Every clip below is our own work, from our ASLA 2026 national session.</p></div>
+    <div class="vids">
+      <figure><video src="media/clip-central-park.mp4" poster="media/clip-central-park.jpg" controls preload="none" playsinline></video><figcaption><b>Central Park from one prompt</b><span class="mut">Terrain, water, trees and context buildings, fully editable.</span></figcaption></figure>
+      <figure><video src="media/clip-vase.mp4" poster="media/clip-vase.jpg" controls preload="none" playsinline></video><figcaption><b>Charrette, AI modeling in SketchUp</b><span class="mut">Prompt, photo or sketch to a native model, step by step.</span></figcaption></figure>
+      <figure><video src="media/clip-terrain.mp4" poster="media/clip-terrain.jpg" controls preload="none" playsinline></video><figcaption><b>Terrain and site modeling</b><span class="mut">Grading and site context built in minutes.</span></figcaption></figure>
+      <figure><video src="media/clip-custom-tools.mp4" poster="media/clip-custom-tools.jpg" controls preload="none" playsinline></video><figcaption><b>Custom tools in weeks</b><span class="mut">Grading, parking and layout tools built for real project needs.</span></figcaption></figure>
+      <figure><video src="media/clip-image-prompts.mp4" poster="media/clip-image-prompts.jpg" controls preload="none" playsinline></video><figcaption><b>Concept imagery</b><span class="mut">From sketch and model to render with controlled prompts.</span></figcaption></figure>
+      <figure><video src="media/clip-animation.mp4" poster="media/clip-animation.jpg" controls preload="none" playsinline></video><figcaption><b>AI animation</b><span class="mut">Motion for pursuits and public meetings.</span></figcaption></figure>
+      <figure><video src="media/clip-drone.mp4" poster="media/clip-drone.jpg" controls preload="none" playsinline></video><figcaption><b>Drone program</b><span class="mut">Capture, processing and design on real terrain.</span></figcaption></figure>
+      <figure><video src="media/clip-scaffolding.mp4" poster="media/clip-scaffolding.jpg" controls preload="none" playsinline></video><figcaption><b>Human review at every step</b><span class="mut">People set the goal and approve the result.</span></figcaption></figure>
+      <figure><video src="media/clip-liability.mp4" poster="media/clip-liability.jpg" controls preload="none" playsinline></video><figcaption><b>Liability and responsibility</b><span class="mut">What licensure means when AI drafts the work.</span></figcaption></figure>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="head"><span class="kick">The tool library</span><h2>Tools we own, and tools we have built for a firm</h2><p class="lead">Charrette, PlaceMaker and Urban Paint are ours and come with us. NOVA and the review bot belong to our current firm; they show what we would build new for RVi, on RVi's data.</p></div>
+    <div class="tools">
+      <div><span class="host">Ours: SketchUp, Revit, Civil 3D, Rhino, Blender</span><h3>Charrette</h3><p class="mut">Our AI modeling assistant. A prompt, photo or sketch becomes an editable native model, with a visible plan for every step.</p></div>
+      <div><span class="host">Built for our current firm</span><h3>NOVA</h3><p class="mut">An AI rendering app for concept imagery, designed and built by us, then taken over by firm IT for deployment across studios.</p></div>
+      <div><span class="host">Ours: SketchUp, Revit, AutoCAD</span><h3>PlaceMaker</h3><p class="mut">Commercial site-context app Daniel co-created: roads, buildings, terrain and aerials imported as clean geometry.</p></div>
+      <div><span class="host">Ours: SketchUp, Revit</span><h3>Urban Paint</h3><p class="mut">Street and streetscape generator Daniel co-created for fast urban design modeling.</p></div>
+      <div><span class="host">Ours: AutoCAD</span><h3>Aerial and scan to CAD</h3><p class="mut">Aerials and scanned plans turned into clean linework on a firm's own layer standards.</p></div>
+      <div><span class="host">Built for our current firm</span><h3>QA/QC review bot</h3><p class="mut">AI review of construction document sets for missing notes, conflicts and errors, ahead of the human check.</p></div>
+    </div>
+    <div class="shots" style="margin-top:28px">
+      <figure style="margin:0" class="st"><img src="media/ex-grading.jpg" alt="Grading tool cutting a path into terrain with retaining walls in red"><span class="mut">Grading tool: a path graded to slope with retaining walls flagged.</span></figure>
+      <figure style="margin:0" class="st"><img src="media/ex-parking.jpg" alt="Parametric parking tool over a site plan"><span class="mut">Parametric parking: stalls, islands and lights from a boundary and a few rules.</span></figure>
+      <figure style="margin:0" class="st"><img src="media/ex-workflow-coding.jpg" alt="Five step human and AI workflow diagram"><span class="mut">Our build method: human defines, AI drafts, human tests, both refine.</span></figure>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="w g2" style="align-items:start">
+    <div class="st" style="gap:14px"><span class="kick">Advising other firms</span><h2>Consulting</h2>
+      <p>We teach AI adoption to design firms as a six-module program: fundamentals, image and video generation, 3D modeling with AI, custom tools, policy and liability, and firm strategy. It is the same playbook The AI Lab would run inside RVi, already tested on audiences across the profession.</p></div>
+    <div class="st" style="gap:14px"><span class="kick">Speaking</span><h2>The profession knows us</h2>
+      <table class="stack"><thead><tr><th>Year</th><th>Where</th></tr></thead><tbody>
+        <tr><td>2026</td><td>CLARB Annual Meeting keynote on AI opportunities and risks</td></tr>
+        <tr><td>2026</td><td>ASLA National: AI in Professional Practice, with Kelly A. Curl, CSU</td></tr>
+        <tr><td>2026</td><td>Trimble Dimensions, SketchUp 3D Summit, 3D Basecamp</td></tr>
+        <tr><td>2026</td><td>Landscape Architecture Magazine: "Your Mileage May Vary"</td></tr>
+        <tr><td>2026</td><td>ASLA webinar on AI and professional responsibility; Groundwork panel</td></tr>
+        <tr><td>2025</td><td>ASLA National, Twin States and Central States; AWFS Fair; LaBash</td></tr>
+      </tbody></table></div>
+  </div></div>
+</section>
+
+<!-- ============ TERMS ============ -->
+<section class="view" id="v-terms">
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">What we are looking for</span><h1>The terms that let The AI Lab work</h1>
+      <p class="lead">We are a team of two and we would join together. These are the terms that let us do the work above well, and keep doing it.</p></div>
+    <div class="ask">
+      <div><span class="n">1</span><h3>Full-time, remote from our Colorado homes</h3><p class="mut">Both of us full-time, working from home with flexible hours and agreed availability. In the Denver and Fort Collins studios when the work calls for it, and travel to every region as the program needs.</p></div>
+      <div><span class="n">2</span><h3>A significant pay increase</h3><p class="mut">Market compensation for a firm-wide, director-level technology role: a clear step above what we earn today, set against the value the Lab returns.</p></div>
+      <div><span class="n">3</span><h3>A bonus tied to results</h3><p class="mut">An annual bonus tied to measurable outcomes agreed with leadership at the start of each year: adoption, time saved and pursuits supported.</p></div>
+      <div><span class="n">4</span><h3>Titles that match the role</h3><p class="mut">Titles that let us speak for RVi with clients, vendors and the profession, such as Director and Associate Director of The AI Lab.</p></div>
+      <div><span class="n">5</span><h3>A program role, not a billable target</h3><p class="mut">The Lab is measured on what it delivers to the firm, with agreed project-support time, rather than on a utilization quota.</p></div>
+      <div><span class="n">6</span><h3>Our tools stay ours</h3><p class="mut">We keep ownership of the software we build for the profession, including Charrette, PlaceMaker and Urban Paint, and RVi uses all of it firm-wide at no cost. RVi's data, drawings, client work and RVi-specific tools stay RVi's. We would put both sides in writing at the start.</p></div>
+      <div><span class="n">7</span><h3>Room to consult, teach and speak</h3><p class="mut">Freedom to advise other firms on AI, teach, write, speak and run our conference, disclosed to RVi, with clear limits: no RVi clients, no competing design work, RVi information kept confidential.</p></div>
+      <div><span class="n">8</span><h3>Health insurance and a 401(k)</h3><p class="mut">Full health coverage and a 401(k) with a firm match, plus the usual professional dues, licensure and conference costs.</p></div>
+    </div>
+  </div></div>
+  <div class="band" style="background:var(--surf)"><div class="w g2" style="align-items:center">
+    <div class="st" style="gap:12px"><span class="kick">What RVi gets in return</span><h2>Two people, a full program</h2></div>
+    <div class="give st" style="gap:10px">
+      <p>A running AI program instead of a search for one, with clear roles: Daniel leads strategy, tool building and RVi's voice in the profession; Jenn leads research, training, adoption and visual production. A tool library that already exists. A national profile in AI for landscape architecture. And two people who have already done this once, inside a multi-office firm, and know where the mistakes are.</p>
+      <p class="mut">The specifics are a conversation. We would like to start with an hour with Paul and the leadership team.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ PEOPLE ============ -->
+<section class="view" id="v-people">
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">Resumes and CVs</span><h1>Who you would be hiring</h1></div>
+    <div class="person">
+      <img src="media/headshot-tal.jpg" alt="Daniel Tal">
+      <div class="st">
+        <h2>Daniel A. Tal, FASLA, RLA</h2>
+        <span class="role">Digital Studio Manager and lead of firm-mandated AI research and development</span>
+        <p>Landscape architect, author, software developer and lecturer with 28 years in practice. Elevated to ASLA Fellow in 2020 for leadership in technology. Registered landscape architect in Colorado since 2009. Tech Editor at Large for Landscape Architecture Magazine since 2015. Creator of PlaceMaker, Urban Paint and Charrette.</p>
+      </div>
+    </div>
+
+    <h3 class="sub">Experience</h3>
+    <table class="cv">
+      <tr><td>2020 to now</td><td><b>Confluence</b>, Denver. Digital Studio Manager. Leads firm-mandated AI research and development with Jenn Becker; training, drone and technology implementation across nine offices; built NOVA, the firm's AI rendering app.</td></tr>
+      <tr><td>2017 to now</td><td><b>PlaceMaker and Urban Paint</b>. Co-creator and owner of two commercial 3D modeling apps for SketchUp, AutoCAD and Revit.</td></tr>
+      <tr><td>2015 to now</td><td><b>Landscape Architecture Magazine</b>. Tech Editor at Large: about six technology features a year on drones, VR, coding, autonomous vehicles and AI.</td></tr>
+      <tr><td>2016 to 2020</td><td><b>DHM Design</b>, Denver. Digital Studio Manager. More than 100 modeling, rendering and drone projects across four offices, plus staff training.</td></tr>
+      <tr><td>2014 to 2016</td><td><b>Stanley Consultants</b>, Centennial. Ran the 3D visualization studio for a 1,000-person engineering firm: over 200 projects in 20 months with more than 150 colleagues; project manager on a flood mitigation trail and waterfront park.</td></tr>
+      <tr><td>2010 to 2014</td><td><b>Ambit3D</b>, Lakewood. Founder. 3D modeling, animation, design services and software training for firms nationwide.</td></tr>
+      <tr><td>2008 to 2010</td><td><b>RNL</b>, Denver. Design, visualization and project management; master plans and open space for communities in Abu Dhabi and Dubai; teams of 3 to 10.</td></tr>
+      <tr><td>2005 to 2008</td><td><b>studioINSITE</b>, Denver. Project landscape architect for the Denver Justice Center campus with Steven Holl Architects; 14th Street corridor guidelines.</td></tr>
+      <tr><td>2000 to 2005</td><td><b>EDAW</b>, Fort Collins. Design, construction documents and head of 3D graphics for the office.</td></tr>
+      <tr><td>1998 to 2000</td><td><b>Ed Shalkey and Associates; David Jenson Associates</b>, Denver. Drafting, graphics and project support.</td></tr>
+    </table>
+
+    <h3 class="sub">Selected projects</h3>
+    <table class="cv">
+      <tr><td>Communities</td><td>Al Ghadeer (600 acres) and Ghan Toot (1,200 acres), Abu Dhabi; Jebel Ali, Dubai; Ruwais master plan; 9 Mile TOD, Aurora; West Seneca Place, NY.</td></tr>
+      <tr><td>Public places</td><td>Cedar Rapids flood mitigation and riverfront revitalization, Iowa; Bettendorf pocket park; Evergreen Lake boardwalk; Houts and Equalizer park and trails, Loveland; Evans Park, Elizabeth.</td></tr>
+      <tr><td>Civic and campus</td><td>Denver Justice Center; National Marine Corps Museum park, Quantico; NREL plaza, Golden; Metro State plaza, Auraria; Fort Greely design guides, Alaska; CDOT I-25 rest area.</td></tr>
+      <tr><td>Planning</td><td>Destin Harbor District vision plan, Florida; Rockingham Road complete street, Davenport; Main Street Square competition, Rapid City (shortlisted).</td></tr>
+    </table>
+
+    <h3 class="sub">Books, writing and service</h3>
+    <table class="cv">
+      <tr><td>Books, Wiley</td><td><b>Drone Technology in Architecture, Engineering and Construction</b> (with Jon Altschuld, 2021); <b>SketchUp for Site Design</b> (2009, 2nd edition 2016); <b>Rendering in SketchUp</b> (2013).</td></tr>
+      <tr><td>Articles</td><td>"Your Mileage May Vary," LAM 2026; "More Than Toys," LAM 2017; JoDLA 2020 paper with Adam Mekies; LAM features on terrain modeling, rendering and CAD workflows.</td></tr>
+      <tr><td>Speaking</td><td>More than 40 national talks since 2005, including a 3D Basecamp keynote (2016), ASLA featured speaker sessions, the Harvard-Smithsonian Center for Astrophysics, and the CLARB 2026 keynote.</td></tr>
+      <tr><td>Registration</td><td>Fellow, ASLA (2020). Registered Landscape Architect, Colorado (2009 to present).</td></tr>
+      <tr><td>Service</td><td>ASLA Education Committee (2012 to 2014); ASLA AMEC Committee (2012 to 2015); ASLA Student Awards jury (2019); CSU Landscape Architecture Alumni Board.</td></tr>
+      <tr><td>Education</td><td>Colorado State University, BS Landscape Architecture, 1998. SUNY Delhi, AA Liberal Arts, 1992.</td></tr>
+    </table>
+  </div></div>
+
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="person">
+      <img src="media/headshot-becker.jpg" alt="Jenn Becker">
+      <div class="st">
+        <h2>Jenn Becker, ASLA</h2>
+        <span class="role">Digital Technology Strategist and co-lead of AI research and development</span>
+        <p>Designer, 3D visualization specialist and FAA-licensed drone pilot. Runs point on daily AI research: evaluates established and startup AI companies, writes the regular AI briefing to firm leadership, and deploys AI tools to staff. Manages 13 drone pilots across nine offices. Co-presents nationally on AI with Daniel.</p>
+      </div>
+    </div>
+    <h3 class="sub">Experience</h3>
+    <table class="cv">
+      <tr><td>2022 to now</td><td><b>Confluence</b>, Denver. Digital Technology Strategist, co-manager of the Digital Studio. AI research and development for the firm; 3D models, renderings, animation and multimedia for nine offices; trains drone pilots across the country; wrote the firm's 3D modeling training standards.</td></tr>
+      <tr><td>2019 to 2022</td><td><b>Flow Design Collaborative</b>, Denver. Landscape Designer. Ran the 3D graphics studio; drone pilot, CAD standards lead and website designer; entitlement and construction document sets.</td></tr>
+      <tr><td>2016 to 2019</td><td><b>DHM Design</b>, Denver. Landscape Designer. Park, trail and ecologically sensitive sites for the National Park Service, BLM and municipalities; graphics and documents for Denver's first shared street and fire restoration projects; renderings and animation alongside Daniel.</td></tr>
+    </table>
+    <h3 class="sub">Selected projects</h3>
+    <table class="cv">
+      <tr><td>Falls Park</td><td>Sioux Falls, South Dakota. Led the 3D effort for the master plan: drone scan for existing conditions, SketchUp model, Lumion renderings.</td></tr>
+      <tr><td>Wallace Grimes Park</td><td>Grimes, Iowa. Led the 3D effort for a 26-acre park, including a day and night animation.</td></tr>
+    </table>
+    <h3 class="sub">Speaking, skills and education</h3>
+    <table class="cv">
+      <tr><td>Speaking</td><td>ASLA National 2026 and 2025, CLARB 2026, Trimble Dimensions 2026, SketchUp 3D Summit and 3D Basecamp (2024 to 2026), AWFS Fair 2025, with Daniel Tal.</td></tr>
+      <tr><td>Tools</td><td>AutoCAD, Civil 3D, SketchUp, Lumion, D5, Twinmotion, Pix4D, Adobe Photoshop, Premiere, Illustrator and InDesign; generative AI image, video and modeling tools.</td></tr>
+      <tr><td>Licenses</td><td>FAA-licensed remote drone pilot.</td></tr>
+      <tr><td>Education</td><td>Colorado State University, BS Landscape Architecture, minor in Global Environmental Sustainability; 2014 ASLA Merit Award. Front Range Community College, teaching assistant, Architecture and Landscape Design I and II.</td></tr>
+    </table>
+    <p class="mut" style="margin-top:26px">References available on request.</p>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="w"><span>The AI Lab &nbsp;/&nbsp; Daniel Tal + Jenn Becker &nbsp;/&nbsp; Prepared for RVi Planning + Landscape Architecture</span><span>Rev 01 &nbsp;/&nbsp; December 2026 &nbsp;/&nbsp; Shared privately</span></div></footer>
+
+<script>
+{
+  const views=["lab","plan","work","terms","people"];
+  const links=[...document.querySelectorAll("nav a")];
+  const show=()=>{
+    let h=location.hash.slice(1); if(!views.includes(h)) h="lab";
+    for(const v of views) document.getElementById("v-"+v).classList.toggle("on",v===h);
+    for(const a of links) a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+h), a.getAttribute("href")==="#"+h && a.setAttribute("aria-current","page");
+    for(const v of document.querySelectorAll(".view:not(.on) video")) v.pause();
+    window.scrollTo(0,0);
+  };
+  addEventListener("hashchange",show); show();
+  const fill=()=>{for(const c of document.querySelectorAll(".stack td:not([data-l])")){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const h=c.closest("table").rows[0].cells[i];c.dataset.l=h?h.textContent:""}};
+  fill();
+}
+</script>
+</body>
+</html>
