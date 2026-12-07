@@ -55,7 +55,7 @@ nav a:hover{color:var(--bink)}nav a[aria-current=page]{background:#1f4a3f;color:
 .cap{font-size:.86rem;color:var(--bmut);margin-top:10px}
 .names{font-family:var(--disp);font-weight:650;font-size:1.1rem;color:var(--bink)}
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stats div{padding:20px 14px;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
 .stats b{display:block;font-family:var(--disp);font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;color:var(--acc);line-height:1;font-stretch:80%}
 .stats span{font-size:.92rem;color:var(--mut)}
@@ -118,7 +118,7 @@ footer{padding-block:28px;font-size:.88rem;color:var(--bmut);background:var(--ba
 footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 @media (max-width:900px){
   .hero .w,.g2,.g3,.g4,.phase,.vids,.tools,.shots,.ask,.who{grid-template-columns:minmax(0,1fr)}
-  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats div:nth-child(3){border-right:0}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(2n){border-right:0}
   .phase>div{border-right:0;border-bottom:1px solid var(--line)}
   nav{margin-left:0;width:100%}
 }
@@ -163,8 +163,6 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <div><b>3 yrs</b><span>firm-funded AI research and development</span></div>
       <div><b>30</b><span>working proofs of concept in 30 days</span></div>
       <div><b>17</b><span>national AI talks and articles, 2024 to 2026</span></div>
-      <div><b>13</b><span>drone pilots managed across 9 offices</span></div>
-      <div><b>3</b><span>Wiley books on design technology</span></div>
       <div><b>28</b><span>years in landscape architecture practice</span></div>
     </div>
   </div>
