@@ -176,6 +176,10 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:50%;width:52px;height:52px;font-size:1.7rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .lb button:hover{background:rgba(255,255,255,.25)}
 .lb .x{top:14px;right:14px}.lb .pv{left:14px;top:50%;transform:translateY(-50%)}.lb .nx{right:14px;top:50%;transform:translateY(-50%)}
+.cvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:start}
+.cvs .person{grid-template-columns:120px minmax(0,1fr);gap:18px}.cvs .person img{width:120px}
+.cvs .cv td:first-child{width:7.5em}
+@media (max-width:900px){.cvs{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -604,6 +608,36 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <section class="view" id="v-people">
   <div class="band" style="background:var(--surf)"><div class="w">
     <div class="head"><span class="kick">Resumes and CVs</span><h1>Who you would be hiring</h1></div>
+    <div class="cvs">
+      <article class="st">
+    <div class="person">
+      <img src="media/headshot-becker.jpg" alt="Jenn Becker">
+      <div class="st">
+        <h2>Jenn Becker, ASLA</h2>
+        <span class="role">Digital Technology Strategist and co-lead of AI research and development</span>
+        <p>Designer, 3D visualization specialist and FAA-licensed drone pilot. Runs point on daily AI research: evaluates established and startup AI companies, writes the regular AI briefing to firm leadership, and deploys AI tools to staff. Manages 13 drone pilots across nine offices. Co-presents nationally on AI with Daniel.</p>
+      </div>
+    </div>
+    <h3 class="sub">Experience</h3>
+    <table class="cv">
+      <tr><td>2022 to now</td><td><b>Confluence</b>, Denver. Digital Technology Strategist, co-manager of the Digital Studio. AI research and development for the firm; 3D models, renderings, animation and multimedia for nine offices; trains drone pilots across the country; wrote the firm's 3D modeling training standards.</td></tr>
+      <tr><td>2019 to 2022</td><td><b>Flow Design Collaborative</b>, Denver. Landscape Designer. Ran the 3D graphics studio; drone pilot, CAD standards lead and website designer; entitlement and construction document sets.</td></tr>
+      <tr><td>2016 to 2019</td><td><b>DHM Design</b>, Denver. Landscape Designer. Park, trail and ecologically sensitive sites for the National Park Service, BLM and municipalities; graphics and documents for Denver's first shared street and fire restoration projects; renderings and animation alongside Daniel.</td></tr>
+    </table>
+    <h3 class="sub">Selected projects</h3>
+    <table class="cv">
+      <tr><td>Falls Park</td><td>Sioux Falls, South Dakota. Led the 3D effort for the master plan: drone scan for existing conditions, SketchUp model, Lumion renderings.</td></tr>
+      <tr><td>Wallace Grimes Park</td><td>Grimes, Iowa. Led the 3D effort for a 26-acre park, including a day and night animation.</td></tr>
+    </table>
+    <h3 class="sub">Speaking, skills and education</h3>
+    <table class="cv">
+      <tr><td>Speaking</td><td>ASLA National 2026 and 2025, CLARB 2026, Trimble Dimensions 2026, SketchUp 3D Summit and 3D Basecamp (2024 to 2026), AWFS Fair 2025, with Daniel Tal.</td></tr>
+      <tr><td>Tools</td><td>AutoCAD, Civil 3D, SketchUp, Lumion, D5, Twinmotion, Pix4D, Adobe Photoshop, Premiere, Illustrator and InDesign; generative AI image, video and modeling tools.</td></tr>
+      <tr><td>Licenses</td><td>FAA-licensed remote drone pilot.</td></tr>
+      <tr><td>Education</td><td>Colorado State University, BS Landscape Architecture, minor in Global Environmental Sustainability; 2014 ASLA Merit Award. Front Range Community College, teaching assistant, Architecture and Landscape Design I and II.</td></tr>
+    </table>
+      </article>
+      <article class="st">
     <div class="person">
       <img src="media/headshot-tal.jpg" alt="Daniel Tal">
       <div class="st">
@@ -644,35 +678,8 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <tr><td>Service</td><td>ASLA Education Committee (2012 to 2014); ASLA AMEC Committee (2012 to 2015); ASLA Student Awards jury (2019); CSU Landscape Architecture Alumni Board.</td></tr>
       <tr><td>Education</td><td>Colorado State University, BS Landscape Architecture, 1998. SUNY Delhi, AA Liberal Arts, 1992.</td></tr>
     </table>
-  </div></div>
-
-  <div class="band" style="background:var(--surf)"><div class="w">
-    <div class="person">
-      <img src="media/headshot-becker.jpg" alt="Jenn Becker">
-      <div class="st">
-        <h2>Jenn Becker, ASLA</h2>
-        <span class="role">Digital Technology Strategist and co-lead of AI research and development</span>
-        <p>Designer, 3D visualization specialist and FAA-licensed drone pilot. Runs point on daily AI research: evaluates established and startup AI companies, writes the regular AI briefing to firm leadership, and deploys AI tools to staff. Manages 13 drone pilots across nine offices. Co-presents nationally on AI with Daniel.</p>
-      </div>
+      </article>
     </div>
-    <h3 class="sub">Experience</h3>
-    <table class="cv">
-      <tr><td>2022 to now</td><td><b>Confluence</b>, Denver. Digital Technology Strategist, co-manager of the Digital Studio. AI research and development for the firm; 3D models, renderings, animation and multimedia for nine offices; trains drone pilots across the country; wrote the firm's 3D modeling training standards.</td></tr>
-      <tr><td>2019 to 2022</td><td><b>Flow Design Collaborative</b>, Denver. Landscape Designer. Ran the 3D graphics studio; drone pilot, CAD standards lead and website designer; entitlement and construction document sets.</td></tr>
-      <tr><td>2016 to 2019</td><td><b>DHM Design</b>, Denver. Landscape Designer. Park, trail and ecologically sensitive sites for the National Park Service, BLM and municipalities; graphics and documents for Denver's first shared street and fire restoration projects; renderings and animation alongside Daniel.</td></tr>
-    </table>
-    <h3 class="sub">Selected projects</h3>
-    <table class="cv">
-      <tr><td>Falls Park</td><td>Sioux Falls, South Dakota. Led the 3D effort for the master plan: drone scan for existing conditions, SketchUp model, Lumion renderings.</td></tr>
-      <tr><td>Wallace Grimes Park</td><td>Grimes, Iowa. Led the 3D effort for a 26-acre park, including a day and night animation.</td></tr>
-    </table>
-    <h3 class="sub">Speaking, skills and education</h3>
-    <table class="cv">
-      <tr><td>Speaking</td><td>ASLA National 2026 and 2025, CLARB 2026, Trimble Dimensions 2026, SketchUp 3D Summit and 3D Basecamp (2024 to 2026), AWFS Fair 2025, with Daniel Tal.</td></tr>
-      <tr><td>Tools</td><td>AutoCAD, Civil 3D, SketchUp, Lumion, D5, Twinmotion, Pix4D, Adobe Photoshop, Premiere, Illustrator and InDesign; generative AI image, video and modeling tools.</td></tr>
-      <tr><td>Licenses</td><td>FAA-licensed remote drone pilot.</td></tr>
-      <tr><td>Education</td><td>Colorado State University, BS Landscape Architecture, minor in Global Environmental Sustainability; 2014 ASLA Merit Award. Front Range Community College, teaching assistant, Architecture and Landscape Design I and II.</td></tr>
-    </table>
     <p class="mut" style="margin-top:26px">References available on request.</p>
   </div></div>
 </section>
