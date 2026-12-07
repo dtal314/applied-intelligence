@@ -205,6 +205,11 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 @media (max-width:760px){.tiles{grid-template-columns:minmax(0,1fr)}}
 .site-link{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 16px 8px 8px;background:var(--bg);align-self:flex-start}
 .site-link:hover{border-color:var(--acc)}.site-link img{width:150px;height:auto;border-radius:4px;display:block}.site-link b{display:block;color:var(--acc);font-size:1.05rem}.site-link small{color:var(--mut);font-size:.88rem}
+nav{counter-reset:tab}
+nav a{position:relative;counter-increment:tab;padding-right:20px}
+nav a::after{content:counter(tab);position:absolute;top:5px;right:2px;width:16px;height:16px;border-radius:50%;font:700 .66rem/16px var(--body);text-align:center;color:#fff;background:var(--g)}
+nav a:nth-child(3n+2)::after{background:var(--t)}nav a:nth-child(3n)::after{background:var(--o)}
+nav a[aria-current=page]::after{box-shadow:0 0 0 2px #fff}
 </style>
 </head>
 <body>
