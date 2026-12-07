@@ -112,6 +112,20 @@ td:first-child{font-weight:600;white-space:nowrap}
 .asks li{padding:16px 0 16px 30px;border-bottom:1px solid var(--line);position:relative;font-size:1.08rem}
 .asks li::before{content:"";position:absolute;left:4px;top:1.45em;width:10px;height:10px;border-radius:50%;background:var(--sun)}
 @media (max-width:900px){.sess{grid-template-columns:minmax(0,1fr)}.phead{grid-template-columns:minmax(0,1fr);gap:6px}}
+.pf-hero{background:linear-gradient(160deg,var(--surf),var(--bg))}
+.pf-lead{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:14px}
+.pf-lead img{width:100%;height:100%;object-fit:cover;border-radius:6px;display:block;min-height:180px}
+.pf-lead img:first-child{grid-row:span 2;aspect-ratio:16/10}
+.anims{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.anims figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.anims video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000;border-radius:5px}
+.anims b{display:block;font-family:var(--disp);color:var(--bink)}.anims span{font-size:.9rem;color:var(--bmut)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:5px;display:block;transition:transform .25s}
+.gallery img:hover{transform:scale(1.03)}
+@media (max-width:900px){.anims{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-lead{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}.pf-lead img:first-child{grid-row:auto}}
+@media (max-width:600px){.anims{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.gallery img{transition:none}}
 /* people */
 .person{display:grid;grid-template-columns:170px minmax(0,1fr);gap:26px;align-items:start}
 .person img{width:170px;aspect-ratio:4/5;object-fit:cover;border-radius:5px;display:block}
@@ -143,7 +157,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <a href="#lab">The proposal</a>
     <a href="#plan">30 / 60 / 90</a>
     <a href="#terms">The Ask</a>
-    <a href="#people">Resumes</a>
+    <a href="#people">3D / Resume</a>
   </nav>
 </div></header>
 
@@ -516,8 +530,31 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <!-- ============ PEOPLE ============ -->
 <section class="view" id="v-people">
+  <div class="band pf-hero"><div class="w">
+    <div class="head"><span class="kick">3D / Resume</span><h1>We model, render and animate. We always have.</h1>
+      <p class="lead">Before AI, and alongside it: 3D modeling, computer graphics, animation, drone capture and design for landscape, planning and architecture. This is the work behind three Wiley books, two commercial apps and two digital studios. It is the craft the Studio for Design Intelligence is built on.</p></div>
+    <div class="pf-lead"><img src="media/pf-tw27.jpg" alt="Photoreal rendering of a mixed-use street"><img src="media/pf-su30.jpg" alt="SketchUp visualization of a hotel waterfront"><img src="media/pf-tw04.jpg" alt="Rendered mountain terrain with forest"></div>
+  </div></div>
+
+  <div class="band dark"><div class="w">
+    <div class="head"><span class="kick">Animation and 3D capture</span><h2>Moving pictures of real places</h2></div>
+    <div class="anims">
+      <figure><video src="media/anim-telluride.mp4" poster="media/anim-telluride.jpg" controls preload="none" playsinline muted></video><figcaption><b>Telluride, Colorado</b><span>Drone photogrammetry flyover: a real site rebuilt in 3D</span></figcaption></figure>
+      <figure><video src="media/anim-crown.mp4" poster="media/anim-crown.jpg" controls preload="none" playsinline muted></video><figcaption><b>Crown Mountain Park</b><span>Drone-captured 3D model of an existing park</span></figcaption></figure>
+      <figure><video src="media/clip-animation.mp4" poster="media/clip-animation.jpg" controls preload="none" playsinline muted></video><figcaption><b>Massing to animation</b><span>AI animation from a massing model, ASLA 2026</span></figcaption></figure>
+      <figure><video src="media/anim-placemaker.mp4" poster="media/anim-placemaker.jpg" controls preload="none" playsinline muted></video><figcaption><b>Manhattan in one minute</b><span>PlaceMaker building a city model inside SketchUp</span></figcaption></figure>
+    </div>
+  </div></div>
+
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">Resumes and CVs</span><h1>Who you would be hiring</h1></div>
+    <div class="head"><span class="kick">Photoreal rendering</span><h2>Light, material and atmosphere</h2></div>
+    <div class="gallery"><img src="media/pf-tw00.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw04.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw09.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw17.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw22.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw27.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw28.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw31.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw35.jpg" alt="Photoreal rendering by Daniel Tal"></div>
+    <div class="head" style="margin-top:50px"><span class="kick">Design visualization</span><h2>Parks, plazas, streets and communities in SketchUp</h2></div>
+    <div class="gallery"><img src="media/pf-su00.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su11.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su16.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su21.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su24.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su30.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su31.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su36.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su38.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su39.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su42.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su46.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su54.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su58.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su60.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su62.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su69.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su70.jpg" alt="SketchUp design visualization by Daniel Tal"></div>
+  </div></div>
+
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">Resumes and CVs</span><h2>Who you would be hiring</h2></div>
     <div class="person">
       <img src="media/headshot-tal.jpg" alt="Daniel Tal">
       <div class="st">
