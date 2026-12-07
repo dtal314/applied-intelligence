@@ -51,7 +51,7 @@ nav a:hover{color:var(--bink)}nav a[aria-current=page]{background:#1f4a3f;color:
 .hero .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px;align-items:center}
 .for{display:inline-block;background:var(--sun);color:#1b1505;font-weight:700;padding:5px 12px;border-radius:3px;font-size:.92rem;align-self:flex-start}
 .reel{position:relative;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.reel video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.reel iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
 .cap{font-size:.86rem;color:var(--bmut);margin-top:10px}
 .names{font-family:var(--disp);font-weight:650;font-size:1.1rem;color:var(--bink)}
 /* stats */
@@ -112,7 +112,6 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut);font-weight:600}
   .cv td:first-child{width:6.5em}
 }
-@media (prefers-reduced-motion:reduce){.reel video{display:none}.reel{background:url(media/hero-reel.jpg) center/cover;aspect-ratio:16/9}}
 </style>
 </head>
 <body>
@@ -139,8 +138,8 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <p class="names">Daniel Tal, FASLA, RLA &nbsp;+&nbsp; Jenn Becker, ASLA</p>
     </div>
     <div>
-      <div class="reel"><video src="media/hero-reel-v3.mp4" poster="media/hero-reel.jpg" autoplay muted loop playsinline aria-label="Reel of AI-generated site models, flyovers and renders"></video></div>
-      <p class="cap">Our own AI work: flyovers, massing to render, and an editable Central Park model built from one prompt. Clips from our ASLA 2026 national session.</p>
+      <div class="reel"><iframe src="https://www.youtube-nocookie.com/embed/iYZNCDQbhAQ" title="AI in Professional Practice, ASLA National 2026, full session" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="eager"></iframe></div>
+      <p class="cap">Our most recent national session: AI in Professional Practice, ASLA National Conference, September 2026, with Kelly Curl of Colorado State University. Full recording, 1 hour 16 minutes.</p>
     </div>
   </div></div>
 
@@ -317,17 +316,26 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <section class="view" id="v-work">
   <div class="band"><div class="w">
     <div class="head"><span class="kick">Proof</span><h1>What we have built and put in people's hands</h1>
-      <p class="lead">Neither of us is a trained programmer. We direct AI to write the code, then test every tool on real projects, with written tests, version control and RVi IT review before anything is deployed. Every clip below is our own work, from our ASLA 2026 national session.</p></div>
+      <p class="lead">Neither of us is a trained programmer. We direct AI to write the code, then test every tool on real projects, with written tests, version control and RVi IT review before anything is deployed. Below: our ASLA National 2026 session in full, then sixteen short clips from it.</p></div>
+    <div class="reel" style="margin-bottom:34px"><iframe src="https://www.youtube-nocookie.com/embed/iYZNCDQbhAQ" title="AI in Professional Practice, ASLA National 2026, full session" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+    <h2 style="margin-bottom:18px">Sixteen moments from the session</h2>
     <div class="vids">
-      <figure><video src="media/clip-central-park.mp4" poster="media/clip-central-park.jpg" controls preload="none" playsinline></video><figcaption><b>Central Park from one prompt</b><span class="mut">Terrain, water, trees and context buildings, fully editable.</span></figcaption></figure>
-      <figure><video src="media/clip-vase.mp4" poster="media/clip-vase.jpg" controls preload="none" playsinline></video><figcaption><b>Charrette, AI modeling in SketchUp</b><span class="mut">Prompt, photo or sketch to a native model, step by step.</span></figcaption></figure>
-      <figure><video src="media/clip-terrain.mp4" poster="media/clip-terrain.jpg" controls preload="none" playsinline></video><figcaption><b>Terrain and site modeling</b><span class="mut">Grading and site context built in minutes.</span></figcaption></figure>
-      <figure><video src="media/clip-custom-tools.mp4" poster="media/clip-custom-tools.jpg" controls preload="none" playsinline></video><figcaption><b>Custom tools in weeks</b><span class="mut">Grading, parking and layout tools built for real project needs.</span></figcaption></figure>
-      <figure><video src="media/clip-image-prompts.mp4" poster="media/clip-image-prompts.jpg" controls preload="none" playsinline></video><figcaption><b>Concept imagery</b><span class="mut">From sketch and model to render with controlled prompts.</span></figcaption></figure>
-      <figure><video src="media/clip-animation.mp4" poster="media/clip-animation.jpg" controls preload="none" playsinline></video><figcaption><b>AI animation</b><span class="mut">Motion for pursuits and public meetings.</span></figcaption></figure>
-      <figure><video src="media/clip-drone.mp4" poster="media/clip-drone.jpg" controls preload="none" playsinline></video><figcaption><b>Drone program</b><span class="mut">Capture, processing and design on real terrain.</span></figcaption></figure>
-      <figure><video src="media/clip-scaffolding.mp4" poster="media/clip-scaffolding.jpg" controls preload="none" playsinline></video><figcaption><b>Human review at every step</b><span class="mut">People set the goal and approve the result.</span></figcaption></figure>
-      <figure><video src="media/clip-liability.mp4" poster="media/clip-liability.jpg" controls preload="none" playsinline></video><figcaption><b>Liability and responsibility</b><span class="mut">What licensure means when AI drafts the work.</span></figcaption></figure>
+      <figure><video src="media/clip-adapters.mp4" poster="media/clip-adapters.jpg" controls preload="none" playsinline></video><figcaption><b>We are adapters, not adopters</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-labor.mp4" poster="media/clip-labor.jpg" controls preload="none" playsinline></video><figcaption><b>AI and labor</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-llm.mp4" poster="media/clip-llm.jpg" controls preload="none" playsinline></video><figcaption><b>What a large language model actually is</b><span class="mut">Daniel Tal and Jenn Becker</span></figcaption></figure>
+      <figure><video src="media/clip-liability.mp4" poster="media/clip-liability.jpg" controls preload="none" playsinline></video><figcaption><b>If you use AI, the liability is on you</b><span class="mut">Jenn Becker</span></figcaption></figure>
+      <figure><video src="media/clip-tandem.mp4" poster="media/clip-tandem.jpg" controls preload="none" playsinline></video><figcaption><b>Human + AI, working in tandem</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-scaffolding.mp4" poster="media/clip-scaffolding.jpg" controls preload="none" playsinline></video><figcaption><b>AI builds the scaffolding</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-image-prompts.mp4" poster="media/clip-image-prompts.jpg" controls preload="none" playsinline></video><figcaption><b>Use AI to talk to AI</b><span class="mut">Jenn Becker</span></figcaption></figure>
+      <figure><video src="media/clip-drone.mp4" poster="media/clip-drone.jpg" controls preload="none" playsinline></video><figcaption><b>A drone shot from Google Earth</b><span class="mut">Jenn Becker</span></figcaption></figure>
+      <figure><video src="media/clip-kelly.mp4" poster="media/clip-kelly.jpg" controls preload="none" playsinline></video><figcaption><b>Where AI belongs in the design process</b><span class="mut">Kelly Curl, CSU</span></figcaption></figure>
+      <figure><video src="media/clip-animation.mp4" poster="media/clip-animation.jpg" controls preload="none" playsinline></video><figcaption><b>From massing model to animation</b><span class="mut">Jenn Becker</span></figcaption></figure>
+      <figure><video src="media/clip-citizen-dev.mp4" poster="media/clip-citizen-dev.jpg" controls preload="none" playsinline></video><figcaption><b>English is the new coding language</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-custom-tools.mp4" poster="media/clip-custom-tools.jpg" controls preload="none" playsinline></video><figcaption><b>Custom tools from our own workflows</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-terrain.mp4" poster="media/clip-terrain.jpg" controls preload="none" playsinline></video><figcaption><b>A grading tool built by prompting</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-vase.mp4" poster="media/clip-vase.jpg" controls preload="none" playsinline></video><figcaption><b>Photo to SketchUp model</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-roadmap.mp4" poster="media/clip-roadmap.jpg" controls preload="none" playsinline></video><figcaption><b>Find your person</b><span class="mut">Daniel Tal</span></figcaption></figure>
+      <figure><video src="media/clip-closing.mp4" poster="media/clip-closing.jpg" controls preload="none" playsinline></video><figcaption><b>A return to the fundamentals</b><span class="mut">Daniel Tal</span></figcaption></figure>
     </div>
   </div></div>
 
