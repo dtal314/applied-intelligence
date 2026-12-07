@@ -215,7 +215,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <a href="#lab">Proposal</a>
     <a href="#plan">30 / 60 / 90</a>
     <a href="#terms">The Ask</a>
-    <a href="#design">3D Work</a>
+    <a href="#design">Portfolio</a>
     <a href="#people">Resume</a>
   </nav>
 </div></header>
@@ -612,8 +612,9 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div></div>
 
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">Animated process</span><h2>Sketches, plans and CAD becoming 3D models</h2></div>
-    <div class="gifs"><figure><img src="media/gif-sketch.gif" alt="Animated site sketch turning into an illustrative render" loading="lazy"><figcaption>Sketch to illustrative plan</figcaption></figure><figure><img src="media/gif-cad.gif" alt="Animated CAD plan with layers turning on" loading="lazy"><figcaption>CAD layers sorted for modeling</figcaption></figure><figure><img src="media/gif-model.gif" alt="Animated 3D site model building up by layer" loading="lazy"><figcaption>CAD to 3D site model</figcaption></figure><figure><img src="media/gif-floorplan.gif" alt="Animated floor plan rising into a 3D model" loading="lazy"><figcaption>Floor plan to 3D model</figcaption></figure><figure><img src="media/gif-hotel.gif" alt="Animated hotel model built from reference photos" loading="lazy"><figcaption>Hotel modeled from photos</figcaption></figure><figure><img src="media/gif-concepts.gif" alt="Animated concept massing options for a block" loading="lazy"><figcaption>Concept options in minutes</figcaption></figure><figure><video src="media/gif-house.mp4" poster="media/gif-house.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated house model building from a site"></video><figcaption>House modeled from a plan</figcaption></figure><figure><video src="media/gif-school.mp4" poster="media/gif-school.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated school campus model building up"></video><figcaption>School campus build-up</figcaption></figure><figure><video src="media/gif-courtyard.mp4" poster="media/gif-courtyard.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated courtyard building model"></video><figcaption>Courtyard building walkthrough</figcaption></figure></div>
+    <div class="head"><span class="kick">Animated process</span><h2>Sketch to CAD to 3D model</h2></div>
+    <div class="proc"><figure><img src="media/gif-sketch.gif" alt="Animated site sketch turning into an illustrative render" loading="lazy"><figcaption>Sketch to illustrative plan</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/gif-cad.gif" alt="Animated CAD plan with layers turning on" loading="lazy"><figcaption>CAD layers sorted for modeling</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/gif-model.gif" alt="Animated 3D site model building up by layer" loading="lazy"><figcaption>CAD to 3D site model</figcaption></figure></div>
+    <div class="gifs"><figure><img src="media/gif-hotel.gif" alt="Animated hotel model built from reference photos" loading="lazy"><figcaption>Hotel modeled from photos</figcaption></figure><figure><img src="media/gif-concepts.gif" alt="Animated concept massing options for a block" loading="lazy"><figcaption>Concept options in minutes</figcaption></figure><figure><video src="media/gif-house.mp4" poster="media/gif-house.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated house model building from a site"></video><figcaption>House modeled from a plan</figcaption></figure><figure><video src="media/gif-school.mp4" poster="media/gif-school.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated school campus model building up"></video><figcaption>School campus build-up</figcaption></figure><figure><video src="media/gif-courtyard.mp4" poster="media/gif-courtyard.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated courtyard building model"></video><figcaption>Courtyard building walkthrough</figcaption></figure></div>
   </div></div>
 
 
@@ -744,6 +745,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     for(const v of views) document.getElementById("v-"+v).classList.toggle("on",v===h);
     for(const a of links) a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+h), a.getAttribute("href")==="#"+h && a.setAttribute("aria-current","page");
     for(const v of document.querySelectorAll(".view:not(.on) video")) v.pause();
+    if(!matchMedia("(prefers-reduced-motion: reduce)").matches) for(const v of document.querySelectorAll(".view.on video[autoplay]")) v.play().catch(()=>{});
     window.scrollTo(0,0);
   };
   addEventListener("hashchange",show); show();
