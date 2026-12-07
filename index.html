@@ -172,7 +172,8 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <a href="#lab">The proposal</a>
     <a href="#plan">30 / 60 / 90</a>
     <a href="#terms">The Ask</a>
-    <a href="#people">3D / Resume</a>
+    <a href="#design">3D</a>
+    <a href="#people">Resume</a>
   </nav>
 </div></header>
 
@@ -231,7 +232,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <figure><img src="media/clip-animation.jpg" alt="Frame from an AI animation of a massing model"><figcaption><b>Animation</b><span>Flythroughs and walkthroughs for pursuits and public meetings, from full renders to quick AI motion.</span></figcaption></figure>
       <figure><img src="media/anim-telluride.jpg" alt="Drone photogrammetry model of a mountain site"><figcaption><b>Simulation</b><span>Before and after visual simulations, drone-captured 3D site models, terrain and grading studies.</span></figcaption></figure>
     </div>
-    <p style="margin-top:18px"><a href="#people">See the 3D portfolio</a></p>
+    <p style="margin-top:18px"><a href="#design">See the 3D portfolio</a></p>
   </div></div>
 
   <div class="band"><div class="w">
@@ -549,9 +550,9 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 </section>
 
 <!-- ============ PEOPLE ============ -->
-<section class="view" id="v-people">
+<section class="view" id="v-design">
   <div class="band pf-hero"><div class="w">
-    <div class="head"><span class="kick">3D / Resume</span><h1>We model, render and animate. We always have.</h1>
+    <div class="head"><span class="kick">3D</span><h1>We model, render and animate. We always have.</h1>
       <p class="lead">Before AI, and alongside it: 3D modeling, computer graphics, animation, drone capture and design for landscape, planning and architecture. This is the work behind three Wiley books, two commercial apps and two digital studios. It is the craft the Studio for Design Intelligence is built on.</p></div>
     <div class="pf-lead"><img src="media/pf-tw27.jpg" alt="Photoreal rendering of a mixed-use street"><img src="media/pf-su30.jpg" alt="SketchUp visualization of a hotel waterfront"><img src="media/pf-tw04.jpg" alt="Rendered mountain terrain with forest"></div>
   </div></div>
@@ -579,8 +580,11 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="gallery"><img src="media/pf-su00.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su11.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su16.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su21.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su24.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su30.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su31.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su36.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su38.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su39.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su42.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su46.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su54.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su58.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su60.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su62.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su69.jpg" alt="SketchUp design visualization by Daniel Tal"><img src="media/pf-su70.jpg" alt="SketchUp design visualization by Daniel Tal"></div>
   </div></div>
 
+</section>
+
+<section class="view" id="v-people">
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">Resumes and CVs</span><h2>Who you would be hiring</h2></div>
+    <div class="head"><span class="kick">Resumes and CVs</span><h1>Who you would be hiring</h1></div>
     <div class="person">
       <img src="media/headshot-tal.jpg" alt="Daniel Tal">
       <div class="st">
@@ -659,7 +663,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <script>
 {
-  const views=["lab","plan","terms","people"];
+  const views=["lab","plan","terms","design","people"];
   const links=[...document.querySelectorAll("nav a")];
   const show=()=>{
     let h=location.hash.slice(1); if(!views.includes(h)) h="lab";
