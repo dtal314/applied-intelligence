@@ -190,6 +190,13 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio figure,.ui figure{margin:0}
 .ui{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:26px}.ui img{aspect-ratio:2/1}
 @media (max-width:760px){.proc{flex-direction:column}.arr{transform:rotate(90deg)}.proc figure{width:100%}.trio,.ui{grid-template-columns:minmax(0,1fr)}}
+.books{display:flex;gap:10px;margin-top:10px}.books img{width:72px;height:auto;border-radius:3px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.gifwide{margin-top:8px}.gifwide img{width:100%;border-radius:5px;display:block}
+.gifs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gifs figure{margin:0}
+.gifs img,.gifs video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:5px;display:block;background:#fff;border:1px solid var(--line)}
+.gifs figcaption{font-size:.9rem;color:var(--mut);margin-top:6px;font-weight:600}
+@media (max-width:760px){.gifs{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.gifs video{display:none}}
 </style>
 </head>
 <body>
@@ -586,6 +593,19 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div style="margin-top:28px"><div class="gallery"><img src="media/nova-00.jpg" alt="AI rendering made with NOVA"><img src="media/nova-01.jpg" alt="AI rendering made with NOVA"><img src="media/nova-02.jpg" alt="AI rendering made with NOVA"><img src="media/nova-03.jpg" alt="AI rendering made with NOVA"><img src="media/nova-04.jpg" alt="AI rendering made with NOVA"><img src="media/nova-05.jpg" alt="AI rendering made with NOVA"><img src="media/nova-06.jpg" alt="AI rendering made with NOVA"><img src="media/nova-07.jpg" alt="AI rendering made with NOVA"><img src="media/nova-08.jpg" alt="AI rendering made with NOVA"><img src="media/nova-09.jpg" alt="AI rendering made with NOVA"><img src="media/nova-10.jpg" alt="AI rendering made with NOVA"><img src="media/nova-11.jpg" alt="AI rendering made with NOVA"><img src="media/nova-12.jpg" alt="AI rendering made with NOVA"><img src="media/nova-13.jpg" alt="AI rendering made with NOVA"><img src="media/nova-14.jpg" alt="AI rendering made with NOVA"><img src="media/nova-15.jpg" alt="AI rendering made with NOVA"><img src="media/nova-16.jpg" alt="AI rendering made with NOVA"><img src="media/nova-17.jpg" alt="AI rendering made with NOVA"><img src="media/nova-18.jpg" alt="AI rendering made with NOVA"><img src="media/nova-19.jpg" alt="AI rendering made with NOVA"><img src="media/nova-20.jpg" alt="AI rendering made with NOVA"><img src="media/nova-21.jpg" alt="AI rendering made with NOVA"><img src="media/nova-22.jpg" alt="AI rendering made with NOVA"><img src="media/nova-23.jpg" alt="AI rendering made with NOVA"><img src="media/nova-24.jpg" alt="AI rendering made with NOVA"><img src="media/nova-25.jpg" alt="AI rendering made with NOVA"></div></div>
   </div></div>
 
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="head"><span class="kick">Hand drawn to rendered</span><h2>From a sketchbook page to a finished render</h2>
+      <p class="lead" style="max-width:none">A pen sketch of Yorktown Beach, carried through flat color, a daytime render and a night render, keeping the drawing's composition the whole way.</p></div>
+    <div class="proc"><figure><img src="media/sketch-0.jpg" alt="Pen and ink sketch of Yorktown Beach and its bridge" loading="lazy"><figcaption>1. Hand sketch</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/sketch-1.jpg" alt="Flat color version of the Yorktown Beach sketch" loading="lazy"><figcaption>2. Flat color</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/sketch-2.jpg" alt="Daytime render made from the sketch" loading="lazy"><figcaption>3. Day render</figcaption></figure><span class="arr" aria-hidden="true">&#8594;</span><figure><img src="media/sketch-3.jpg" alt="Night render made from the sketch" loading="lazy"><figcaption>4. Night render</figcaption></figure></div>
+    <div class="gifwide"><img src="media/gif-yorktown.gif" alt="Animated sequence from hand sketch to day and night renders of Yorktown Beach" loading="lazy"></div>
+  </div></div>
+
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">Animated process</span><h2>Sketches, plans and CAD becoming 3D models</h2></div>
+    <div class="gifs"><figure><img src="media/gif-sketch.gif" alt="Animated site sketch turning into an illustrative render" loading="lazy"><figcaption>Sketch to illustrative plan</figcaption></figure><figure><img src="media/gif-cad.gif" alt="Animated CAD plan with layers turning on" loading="lazy"><figcaption>CAD layers sorted for modeling</figcaption></figure><figure><img src="media/gif-model.gif" alt="Animated 3D site model building up by layer" loading="lazy"><figcaption>CAD to 3D site model</figcaption></figure><figure><img src="media/gif-floorplan.gif" alt="Animated floor plan rising into a 3D model" loading="lazy"><figcaption>Floor plan to 3D model</figcaption></figure><figure><img src="media/gif-hotel.gif" alt="Animated hotel model built from reference photos" loading="lazy"><figcaption>Hotel modeled from photos</figcaption></figure><figure><img src="media/gif-concepts.gif" alt="Animated concept massing options for a block" loading="lazy"><figcaption>Concept options in minutes</figcaption></figure><figure><video src="media/gif-house.mp4" poster="media/gif-house.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated house model building from a site"></video><figcaption>House modeled from a plan</figcaption></figure><figure><video src="media/gif-school.mp4" poster="media/gif-school.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated school campus model building up"></video><figcaption>School campus build-up</figcaption></figure><figure><video src="media/gif-courtyard.mp4" poster="media/gif-courtyard.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Animated courtyard building model"></video><figcaption>Courtyard building walkthrough</figcaption></figure></div>
+  </div></div>
+
+
 
 
   <div class="band dark"><div class="w">
@@ -604,10 +624,17 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="gallery"><img src="media/infra-00.jpg" alt="Highway interchange model" loading="lazy"><img src="media/infra-01.jpg" alt="River bridge rendering" loading="lazy"><img src="media/infra-02.jpg" alt="Freeway overpass model" loading="lazy"><img src="media/infra-03.jpg" alt="Pedestrian bridge rendering" loading="lazy"><img src="media/infra-04.jpg" alt="Bridge over a river" loading="lazy"><img src="media/infra-05.jpg" alt="Rail bridge aerial" loading="lazy"><img src="media/infra-06.jpg" alt="Urban freeway rendering" loading="lazy"><img src="media/infra-07.jpg" alt="Transit corridor street" loading="lazy"><img src="media/infra-08.jpg" alt="Complete street intersection" loading="lazy"><img src="media/infra-09.jpg" alt="Roundabout and roadway" loading="lazy"><img src="media/infra-10.jpg" alt="Elevated roadway section" loading="lazy"><img src="media/infra-11.jpg" alt="Energy plant model" loading="lazy"><img src="media/infra-12.jpg" alt="Energy plant at night" loading="lazy"><img src="media/infra-13.jpg" alt="Electrical substation" loading="lazy"><img src="media/infra-14.jpg" alt="Arch bridge over a roadway" loading="lazy"><img src="media/infra-15.jpg" alt="Desert interchange aerial" loading="lazy"><img src="media/dam-00.jpg" alt="Montgomery Dam reservoir aerial" loading="lazy"><img src="media/dam-01.jpg" alt="Montgomery Dam in winter" loading="lazy"><img src="media/dam-02.jpg" alt="Montgomery Dam overall model" loading="lazy"><img src="media/dam-03.jpg" alt="Dam construction staging model" loading="lazy"><img src="media/dam-05.jpg" alt="Dam staging model, phase three" loading="lazy"><img src="media/dam-11.jpg" alt="Dam pump house model" loading="lazy"></div>
   </div></div>
 
-
-
-
   <div class="band"><div class="w">
+    <div class="head"><span class="kick">Studio renders</span><h2>Parks, streets, waterfronts and districts</h2>
+      <p class="lead" style="max-width:none">Renders, aerials and drone capture from our studio work: marinas, pedestrian bridges, play spaces, festival streets, ballparks and boardwalks, by day and night.</p></div>
+    <div class="gallery"><img src="media/studio-00.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-01.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-02.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-03.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-04.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-05.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-06.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-07.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-08.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-09.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-10.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-11.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-12.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-13.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-14.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-15.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-16.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-17.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-18.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-19.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-20.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-21.jpg" alt="Project rendering from our studio" loading="lazy"><img src="media/studio-22.jpg" alt="Project rendering from our studio" loading="lazy"></div>
+  </div></div>
+
+
+
+
+
+  <div class="band" style="background:var(--surf)"><div class="w">
     <div class="head"><span class="kick">Photoreal rendering</span><h2>Light, material and atmosphere</h2></div>
     <div class="gallery"><img src="media/pf-tw00.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw04.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw09.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw17.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw22.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw27.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw28.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw31.jpg" alt="Photoreal rendering by Daniel Tal"><img src="media/pf-tw35.jpg" alt="Photoreal rendering by Daniel Tal"></div>
     <div class="head" style="margin-top:50px"><span class="kick">Design visualization</span><h2>Parks, plazas, streets and communities in SketchUp</h2></div>
@@ -681,7 +708,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
     <h3 class="sub">Books, writing and service</h3>
     <table class="cv">
-      <tr><td>Books, Wiley</td><td><b>Drone Technology in Architecture, Engineering and Construction</b> (with Jon Altschuld, 2021); <b>SketchUp for Site Design</b> (2009, 2nd edition 2016); <b>Rendering in SketchUp</b> (2013).</td></tr>
+      <tr><td>Books, Wiley</td><td><b>Drone Technology in Architecture, Engineering and Construction</b> (with Jon Altschuld, 2021); <b>SketchUp for Site Design</b> (2009, 2nd edition 2016); <b>Rendering in SketchUp</b> (2013).<div class="books"><img src="media/book-drones.jpg" alt="Drone Technology in Architecture, Engineering and Construction, book cover"><img src="media/book-sitedesign.jpg" alt="SketchUp for Site Design, second edition, book cover"><img src="media/book-rendering.jpg" alt="Rendering in SketchUp, book cover"></div></td></tr>
       <tr><td>Articles</td><td>"Your Mileage May Vary," LAM 2026; "More Than Toys," LAM 2017; JoDLA 2020 paper with Adam Mekies; LAM features on terrain modeling, rendering and CAD workflows.</td></tr>
       <tr><td>Speaking</td><td>More than 40 national talks since 2005, including a 3D Basecamp keynote (2016), ASLA featured speaker sessions, the Harvard-Smithsonian Center for Astrophysics, and the CLARB 2026 keynote.</td></tr>
       <tr><td>Registration</td><td>Fellow, ASLA (2020). Registered Landscape Architect, Colorado (2009 to present).</td></tr>
@@ -718,7 +745,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" aria-label="Close">&times;</button><button class="pv" aria-label="Previous image">&#8249;</button><img alt=""><p></p><button class="nx" aria-label="Next image">&#8250;</button></div>
 <script>
 (()=>{const lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('p');let set=[],i=0,last=null;
-const big=src=>/media\/(nova-\d+|nova-ui-\d|nova-step-\d|auto-[a-z0-9-]+|infra-\d+|dam-\d+|pf-(su|tw)\d+)\.jpg$/.test(src)?src.replace('media/','media/big/'):src;
+const big=src=>/media\/(nova-\d+|nova-ui-\d|nova-step-\d|auto-[a-z0-9-]+|sketch-\d|studio-\d+|infra-\d+|dam-\d+|pf-(su|tw)\d+)\.jpg$/.test(src)?src.replace('media/','media/big/'):src;
 const show=()=>{const t=set[i];im.src=big(t.getAttribute('src'));im.alt=t.alt;cap.textContent=t.alt+'  ('+(i+1)+' of '+set.length+')';};
 const open=t=>{const g=t.closest('.gallery,.strip,.craft,.pf-lead,.proc,.trio,.ui')||t.parentElement;set=[...g.querySelectorAll('img')];i=set.indexOf(t);last=t;show();lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus();};
 const close=()=>{lb.classList.remove('on');document.body.style.overflow='';im.removeAttribute('src');if(last)last.focus();};
