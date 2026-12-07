@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Applied Intelligence</title>
-<meta name="claude:search" content="A private proposal website titled Applied Intelligence, addressed to the leadership of a landscape architecture and planning firm. It sets out a 30, 60, 90 day plan for standing up a firm-wide AI program, shows tools, videos and talks as proof, lists the terms the two candidates are seeking, and carries both full resumes. Tabbed pages with a phasing-plan graphic, video clips and CV tables in deep green and white.">
+<title>Applied Sciences</title>
+
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
@@ -91,6 +91,22 @@ td:first-child{font-weight:600;white-space:nowrap}
 .ask div{padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
 .ask .n{font-family:var(--disp);font-weight:800;color:var(--sun);font-size:1.4rem;line-height:1}
 .give{border-left:4px solid var(--acc);padding-left:18px}
+/* plan */
+.phead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;margin-bottom:26px}
+.phead .day{font-size:clamp(4rem,9vw,6.5rem)}
+.sess{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.sess h3{margin-bottom:6px}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.clips:empty{display:none}
+.clips figure{margin:0;display:flex;flex-direction:column;gap:6px}
+.clips video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000;border-radius:5px;display:block}
+.clips figcaption{font-size:.9rem;color:var(--mut)}.dark .clips figcaption{color:var(--bmut)}
+.out2{margin-top:20px;padding:16px 20px;border-left:4px solid var(--sun);background:var(--bg);border-radius:4px;max-width:none}
+.apps{margin-bottom:10px}
+.asks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.asks li{padding:16px 0 16px 30px;border-bottom:1px solid var(--line);position:relative;font-size:1.08rem}
+.asks li::before{content:"";position:absolute;left:4px;top:1.45em;width:10px;height:10px;border-radius:50%;background:var(--sun)}
+@media (max-width:900px){.sess{grid-template-columns:minmax(0,1fr)}.phead{grid-template-columns:minmax(0,1fr);gap:6px}}
 /* people */
 .person{display:grid;grid-template-columns:170px minmax(0,1fr);gap:26px;align-items:start}
 .person img{width:170px;aspect-ratio:4/5;object-fit:cover;border-radius:5px;display:block}
@@ -117,12 +133,11 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <body>
 
 <header class="top"><div class="w">
-  <div class="brand"><span>Applied</span> Intelligence</div>
+  <div class="brand"><span>Applied</span> Sciences</div>
   <nav aria-label="Pages">
     <a href="#lab">The proposal</a>
     <a href="#plan">30 / 60 / 90</a>
-    <a href="#work">The work</a>
-    <a href="#terms">What we are looking for</a>
+    <a href="#terms">To make it work</a>
     <a href="#people">Resumes</a>
   </nav>
 </div></header>
@@ -133,7 +148,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="band dark hero"><div class="w">
     <div class="st" style="gap:20px">
       <span class="for">Prepared for Paul Mills and the RVi leadership team</span>
-      <h1>Applied Intelligence: a working AI program for RVi, ready on day one.</h1>
+      <h1>Applied Sciences: a working AI program for RVi, ready on day one.</h1>
       <p style="font-size:1.17rem">For three years a landscape architecture firm has funded us to research, build and deploy AI across nine offices. We would like to bring that program, its tools and its national profile to RVi, and run it from Colorado for every region.</p>
       <p class="names">Daniel Tal, FASLA, RLA &nbsp;+&nbsp; Jenn Becker, ASLA</p>
     </div>
@@ -168,7 +183,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div></div>
 
   <div class="band" style="background:var(--surf)"><div class="w">
-    <div class="head"><span class="kick">What Applied Intelligence is</span><h2>One small team, three jobs, every region</h2></div>
+    <div class="head"><span class="kick">What Applied Sciences is</span><h2>One small team, three jobs, every region</h2></div>
     <div class="g3">
       <div class="st card"><h3>Research</h3><ul class="l"><li>Test what is real and what is hype, every week</li><li>A monthly AI briefing to the president and regional vice presidents</li><li>Vendor and startup evaluations before RVi spends a dollar</li></ul></div>
       <div class="st card"><h3>Build</h3><ul class="l"><li>Custom tools for RVi workflows, delivered in weeks</li><li>AI rendering, site modeling, plan and document review</li><li>Our existing tool library, available to RVi from the first day</li></ul></div>
@@ -177,7 +192,7 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div></div>
 
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">Built for RVi's practice areas</span><h2>Where Applied Intelligence earns its keep</h2></div>
+    <div class="head"><span class="kick">Built for RVi's practice areas</span><h2>Where Applied Sciences earns its keep</h2></div>
     <div class="g4">
       <div class="st pilot"><h3>Community Development</h3><p class="mut">Master planned community visioning, amenity centers and phasing imagery produced during the pursuit, with terrain and context modeled in hours for sites like Meridiana and Eastmark.</p></div>
       <div class="st pilot"><h3>Hospitality + Entertainment</h3><p class="mut">Concept renders and short animations fast enough to iterate in the client meeting, for resorts, outdoor hospitality and destination work.</p></div>
@@ -204,19 +219,19 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
   <div class="band dark"><div class="w g2" style="align-items:center">
     <div class="st" style="gap:14px"><span class="kick">Our stage, RVi's voice</span><h2>AI in Practice: Boulder 2027</h2><p>We are organizing a two-day working conference for design professionals: sessions on AI fundamentals, image and video generation, 3D modeling with AI, custom tools, liability and firm strategy.</p></div>
-    <div class="st" style="gap:14px"><p>RVi people would be on that stage and in that room, alongside our talks at ASLA, CLARB and Trimble. Applied Intelligence makes RVi visible as a leader in AI for the profession, not a follower.</p><p><a href="https://dtal314.github.io/ai-in-practice-boulder-2027/">See the draft program</a></p></div>
+    <div class="st" style="gap:14px"><p>RVi people would be on that stage and in that room, alongside our talks at ASLA, CLARB and Trimble. Applied Sciences makes RVi visible as a leader in AI for the profession, not a follower.</p><p><a href="https://dtal314.github.io/ai-in-practice-boulder-2027/">See the draft program</a></p></div>
   </div></div>
 </section>
 
 <!-- ============ 30 60 90 ============ -->
 <section class="view" id="v-plan">
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">Implementation plan</span><h1>The first 90 days at RVi</h1>
-      <p class="lead">Built like a phasing plan: each phase stands on its own, and each ends with something leadership can read, judge and fund.</p></div>
+    <div class="head"><span class="kick">The 30 / 60 / 90 plan</span><h1>How Applied Sciences rolls out at RVi</h1>
+      <p class="lead">The plan follows the curriculum we built for AI in Practice: Boulder 2027, taught in order inside RVi. Fundamentals for everyone first, then RVi's new apps, NOVA and Charrette, then custom tools built from RVi's own workflows. Each session is recorded so every office, in every time zone, can take it.</p></div>
     <div class="fig">
-      <svg viewBox="0 0 1000 400" role="img" aria-label="Phasing plan graphic. Phase 30 listen and baseline, phase 60 pilot on live work, phase 90 scale to every region, then year one.">
+      <svg viewBox="0 0 1000 400" role="img" aria-label="Phasing plan. Days 1 to 30 fundamentals for everyone, days 31 to 60 NOVA and Charrette, days 61 to 90 custom tools and the firm roadmap, then year one.">
         <defs>
-          <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#0f6a52" stroke-width="2" opacity=".35"/></pattern>
+          <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#cfe6dc" stroke-width="2" opacity=".25"/></pattern>
           <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12352d"/><stop offset="1" stop-color="#1c4a3e"/></linearGradient>
         </defs>
         <rect width="1000" height="400" fill="url(#sky)"/>
@@ -225,174 +240,190 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
         <g font-family="Archivo, Arial Narrow, sans-serif" font-weight="800">
           <path d="M60 300 L230 300 L250 120 L80 140Z" fill="#2c6b5a" stroke="#cfe6dc" stroke-width="2"/>
           <path d="M60 300 L230 300 L250 120 L80 140Z" fill="url(#hatch)"/>
-          <text x="150" y="235" text-anchor="middle" font-size="76" fill="#ffffff">30</text>
-          <text x="150" y="272" text-anchor="middle" font-size="19" font-weight="600" fill="#cfe6dc">Listen + baseline</text>
+          <text x="155" y="232" text-anchor="middle" font-size="76" fill="#ffffff">30</text>
+          <text x="155" y="270" text-anchor="middle" font-size="20" font-weight="600" fill="#cfe6dc">Fundamentals</text>
           <path d="M270 300 L470 300 L490 90 L290 110Z" fill="#3f8d6f" stroke="#cfe6dc" stroke-width="2"/>
-          <text x="380" y="220" text-anchor="middle" font-size="76" fill="#ffffff">60</text>
-          <text x="380" y="258" text-anchor="middle" font-size="19" font-weight="600" fill="#e6f3ed">Pilot on live work</text>
+          <text x="380" y="218" text-anchor="middle" font-size="76" fill="#ffffff">60</text>
+          <text x="380" y="256" text-anchor="middle" font-size="20" font-weight="600" fill="#e6f3ed">NOVA + Charrette</text>
           <path d="M510 300 L730 300 L750 60 L530 80Z" fill="#58b08a" stroke="#e6f3ed" stroke-width="2"/>
-          <text x="630" y="205" text-anchor="middle" font-size="76" fill="#0d2822">90</text>
-          <text x="630" y="243" text-anchor="middle" font-size="19" font-weight="600" fill="#0d2822">Scale to every region</text>
+          <text x="630" y="203" text-anchor="middle" font-size="76" fill="#0d2822">90</text>
+          <text x="630" y="241" text-anchor="middle" font-size="20" font-weight="600" fill="#0d2822">Custom tools</text>
           <path d="M770 300 L950 300 L960 40 L790 56Z" fill="none" stroke="#f0a531" stroke-width="3" stroke-dasharray="10 8"/>
           <text x="868" y="190" text-anchor="middle" font-size="60" fill="#f0a531">365</text>
-          <text x="868" y="228" text-anchor="middle" font-size="19" font-weight="600" fill="#f0a531">Year one</text>
+          <text x="868" y="228" text-anchor="middle" font-size="20" font-weight="600" fill="#f0a531">Year one</text>
         </g>
-        <g fill="#f0a531"><circle cx="150" cy="318" r="7"/><circle cx="380" cy="318" r="7"/><circle cx="630" cy="318" r="7"/><circle cx="868" cy="318" r="7"/></g>
+        <g fill="#f0a531"><circle cx="155" cy="318" r="7"/><circle cx="380" cy="318" r="7"/><circle cx="630" cy="318" r="7"/><circle cx="868" cy="318" r="7"/></g>
       </svg>
     </div>
+  </div></div>
 
-    <div class="phase">
-      <div>
-        <span class="day">30</span><h3>Listen and baseline</h3>
-        <ul class="l">
-          <li>Meet the president and all five regional vice presidents; agree on what success looks like</li>
-          <li>Interview studio leads and production staff in each region, starting in Denver and Fort Collins</li>
-          <li>Audit software, licenses, data policy and the AI staff already use on their own</li>
-          <li>Pick three workflows where RVi is losing the most hours</li>
-          <li>Issue interim responsible-use guidance so nobody is guessing</li>
-          <li>With RVi IT, clear each tool for security and client data before it touches a live project</li>
-        </ul>
-        <p class="out"><b>Leadership receives</b>An AI baseline report and a one-year roadmap</p>
-      </div>
-      <div>
-        <span class="day">60</span><h3>Pilot on live RVi work</h3>
-        <ul class="l">
-          <li>Three pilots on real projects and pursuits (below), measured in hours and outcomes</li>
-          <li>AI fundamentals session for all staff, online across nine states</li>
-          <li>Name and coach one power user in each region</li>
-          <li>Deliver the first custom tool built for an RVi need</li>
-          <li>Go or no-go threshold for each pilot agreed with leadership before it starts</li>
-        </ul>
-        <p class="out"><b>Leadership receives</b>Pilot results with time saved, cost and quality measured</p>
-      </div>
-      <div>
-        <span class="day">90</span><h3>Scale and standardize</h3>
-        <ul class="l">
-          <li>Roll the pilots that worked out to every region</li>
-          <li>Publish the RVi AI policy and a review ladder matched to risk</li>
-          <li>Open a shared tool and prompt library for all studios</li>
-          <li>Start the monthly AI briefing to leadership</li>
-          <li>Tell the story: an RVi Insights series and conference talks</li>
-        </ul>
-        <p class="out"><b>Leadership receives</b>The RVi AI playbook, a year-one plan and a budget</p>
+  <!-- expectations -->
+  <div class="band dark"><div class="w">
+    <div class="head"><span class="kick">Before day one: honest expectations</span><h2>Adoption is slow. We plan for that.</h2>
+      <p class="lead" style="color:var(--bmut)">Most staff will not change how they work in 90 days, and they should not be pushed to. The plan is built around the people who lean in.</p></div>
+    <div class="g2" style="align-items:start">
+      <ul class="l">
+        <li><b>No mandates, no pressure.</b> Everyone gets the fundamentals. Nobody is told to use a tool they do not trust yet.</li>
+        <li><b>Reward the adopters.</b> Visible credit for staff who bring a working AI method to a project, shared with every region.</li>
+        <li><b>Give adopters time.</b> Budgeted, non-billable hours for power users to learn more, try new tools and bring us workflow ideas.</li>
+        <li><b>Find the builders.</b> In every region there are people who can help create tools. We find them, train them and build with them.</li>
+        <li><b>Do not expect a return yet.</b> Year one builds skill and trust. The payback shows up in year two.</li>
+      </ul>
+      <div class="clips">
+        <figure><video src="media/clip-adapters.mp4" poster="media/clip-adapters.jpg" controls preload="none" playsinline></video><figcaption>We are adapters, not adopters</figcaption></figure>
+        <figure><video src="media/clip-roadmap.mp4" poster="media/clip-roadmap.jpg" controls preload="none" playsinline></video><figcaption>Find your person, and don't expect a return yet</figcaption></figure>
       </div>
     </div>
   </div></div>
 
-  <div class="band" style="background:var(--surf)"><div class="w">
-    <div class="head"><span class="kick">Days 31 to 60</span><h2>Three pilots, chosen for RVi's work</h2><p class="lead">Final picks come out of the first 30 days. These are where we would start.</p></div>
-    <div class="g3">
-      <div class="st pilot"><h3>1. Visioning imagery in hours</h3><p class="mut">AI rendering on a live community or hospitality pursuit: amenity center, entry feature, streetscape. Measured against the current render turnaround and cost.</p></div>
-      <div class="st pilot"><h3>2. Site and terrain modeling</h3><p class="mut">Context, terrain and massing for a new master planned community site, built with our modeling tools in a day instead of a week.</p></div>
-      <div class="st pilot"><h3>3. Plan and document review</h3><p class="mut">AI checks on planting plans, entitlement packages and construction sets for missing notes and errors, before a reviewer signs off.</p></div>
-    </div>
-  </div></div>
-
+  <!-- pipeline -->
   <div class="band"><div class="w">
-    <div class="head"><span class="kick">How leadership keeps score</span><h2>Measures we would report every month</h2></div>
+    <div class="head"><span class="kick">How the work flows</span><h2>Staff do more on their own. The pipeline still runs through Applied Sciences.</h2>
+      <p class="lead">Training does not replace the studio. Staff use NOVA, Charrette and AI assistants for early concepts and everyday tasks. Final imagery, animation, 3D models, custom tools and every new technology still come through us, so quality, data security and licensure stay protected.</p></div>
+    <div class="fig">
+      <svg viewBox="0 0 1000 300" role="img" aria-label="Pipeline diagram. Project teams in nine states use AI for early concepts and send requests to the Applied Sciences studio, which produces final imagery, models, tools and vetted technology for projects and pursuits. Adopters send workflow ideas back to the studio.">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#f0a531"/></marker></defs>
+        <g font-family="Source Sans 3, Segoe UI, sans-serif">
+          <rect x="20" y="60" width="270" height="180" rx="10" fill="#2c6b5a"/>
+          <text x="155" y="100" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="24" fill="#fff">Project teams</text>
+          <text x="155" y="128" text-anchor="middle" font-size="17" fill="#e6f3ed">9 states, every studio</text>
+          <text x="155" y="168" text-anchor="middle" font-size="16" fill="#e6f3ed">AI assistants, research, writing</text>
+          <text x="155" y="192" text-anchor="middle" font-size="16" fill="#e6f3ed">NOVA and Charrette for early concepts</text>
+          <rect x="365" y="30" width="270" height="240" rx="10" fill="#12352d" stroke="#f0a531" stroke-width="3"/>
+          <text x="500" y="72" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="26" fill="#f0a531">Applied Sciences</text>
+          <text x="500" y="112" text-anchor="middle" font-size="17" fill="#e6f3ed">Final imagery and animation</text>
+          <text x="500" y="140" text-anchor="middle" font-size="17" fill="#e6f3ed">3D models and drone capture</text>
+          <text x="500" y="168" text-anchor="middle" font-size="17" fill="#e6f3ed">Custom tools</text>
+          <text x="500" y="196" text-anchor="middle" font-size="17" fill="#e6f3ed">New technology vetted</text>
+          <text x="500" y="224" text-anchor="middle" font-size="17" fill="#e6f3ed">Policy, training, support</text>
+          <rect x="710" y="60" width="270" height="180" rx="10" fill="#58b08a"/>
+          <text x="845" y="110" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="24" fill="#0d2822">Projects + pursuits</text>
+          <text x="845" y="150" text-anchor="middle" font-size="17" fill="#0d2822">Visioning, entitlements,</text>
+          <text x="845" y="174" text-anchor="middle" font-size="17" fill="#0d2822">client meetings, interviews</text>
+          <path d="M295 130 L358 130" stroke="#f0a531" stroke-width="4" marker-end="url(#ar)"/>
+          <text x="326" y="118" text-anchor="middle" font-size="14" fill="var(--mut)">requests</text>
+          <path d="M640 150 L703 150" stroke="#f0a531" stroke-width="4" marker-end="url(#ar)"/>
+          <path d="M358 205 L295 205" stroke="#f0a531" stroke-width="4" stroke-dasharray="6 6" marker-end="url(#ar)"/>
+          <text x="326" y="232" text-anchor="middle" font-size="14" fill="var(--mut)">tools, training</text>
+        </g>
+      </svg>
+    </div>
+  </div></div>
+
+  <!-- 30 -->
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="phead"><span class="day">30</span><div><span class="kick">Days 1 to 30</span><h2>Fundamentals for everyone</h2><p class="mut">Listen, baseline, and teach the basics to every office. This is day one of the Boulder curriculum.</p></div></div>
+    <div class="sess">
+      <div><h3>Listen and baseline</h3><p class="mut">Meet the president and all five regional vice presidents. Interview studio leads in each region, starting in Denver and Fort Collins. Audit software, licenses, data rules and the AI staff already use on their own. List where hours are lost.</p></div>
+      <div class="clips"></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 1. AI fundamentals: from LLMs to your first useful prompt</h3><p class="mut">What a large language model is in plain language, the difference between an answer and a fact, and a simple prompt built from task, context, constraints and output.</p></div>
+      <div class="clips"><figure><video src="media/clip-llm.mp4" poster="media/clip-llm.jpg" controls preload="none" playsinline></video><figcaption>What a large language model actually is</figcaption></figure></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 2. Choosing tools: chat, deep research and evidence</h3><p class="mut">Which assistant for which job, when deep research earns its time, and how to check sources instead of trusting a confident summary. RVi's approved tool list comes out of this.</p></div>
+      <div class="clips"></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 3. Research, writing and proposals</h3><p class="mut">From a question and source material to an outline, a draft and a proposal narrative, with human editing and evidence checks at each step. Aimed at RFP responses, project narratives and entitlement writing.</p></div>
+      <div class="clips"><figure><video src="media/clip-tandem.mp4" poster="media/clip-tandem.jpg" controls preload="none" playsinline></video><figcaption>Human + AI, working in tandem</figcaption></figure><figure><video src="media/clip-scaffolding.mp4" poster="media/clip-scaffolding.jpg" controls preload="none" playsinline></video><figcaption>AI builds the scaffolding</figcaption></figure></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 4. Responsible practice: policy, data and human review</h3><p class="mut">What may go into a tool, who reviews the output, when use is disclosed to clients, and how accountability is recorded. RVi's interim AI policy is issued the same week.</p></div>
+      <div class="clips"><figure><video src="media/clip-liability.mp4" poster="media/clip-liability.jpg" controls preload="none" playsinline></video><figcaption>If you use AI, the liability is on you</figcaption></figure></div>
+    </div>
+    <p class="out2"><b>Day 30, leadership receives:</b> AI baseline report, interim AI policy, the approved tool list, the list of staff who volunteered as adopters, and the top workflows where time is lost.</p>
+  </div></div>
+
+  <!-- 60 -->
+  <div class="band"><div class="w">
+    <div class="phead"><span class="day">60</span><div><span class="kick">Days 31 to 60</span><h2>RVi's new apps: NOVA and Charrette</h2><p class="mut">Generative imagery, animation and 3D modeling, taught on live RVi work. Both apps installed for adopters after RVi IT clears them.</p></div></div>
+    <div class="g2 apps">
+      <div class="card st"><span class="host">AI rendering</span><h3>NOVA</h3><p class="mut">Our AI rendering app. Drop in a SketchUp view, sketch, massing model or Google Earth capture; NOVA segments it so the design stays intact, applies an RVi style and renders in batches. Built for visioning imagery, amenity concepts and pursuit boards.</p></div>
+      <div class="card st"><span class="host">AI 3D modeling</span><h3>Charrette</h3><p class="mut">Our AI modeling assistant for SketchUp, with Revit, Civil 3D, Rhino and Blender versions. A prompt, photo, sketch or CAD file becomes an editable native model, built step by step with a visible plan, so a designer can check every move.</p></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 5. Image prompting for concepts and renderings, with NOVA</h3><p class="mut">Turn sketches, massing models, drone and Google Earth captures into client-ready imagery that keeps design intent. Pilot: NOVA imagery on one live community or hospitality pursuit, timed against today's render turnaround.</p></div>
+      <div class="clips"><figure><video src="media/clip-image-prompts.mp4" poster="media/clip-image-prompts.jpg" controls preload="none" playsinline></video><figcaption>Use AI to talk to AI</figcaption></figure><figure><video src="media/clip-drone.mp4" poster="media/clip-drone.jpg" controls preload="none" playsinline></video><figcaption>A drone shot from Google Earth</figcaption></figure></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 6. Video prompting and AI animation</h3><p class="mut">Storyboard key frames from a massing model, prompt the transitions, and judge where a fast AI animation can stand in for a full rendering pass. Applied Sciences produces the final cut.</p></div>
+      <div class="clips"><figure><video src="media/clip-animation.mp4" poster="media/clip-animation.jpg" controls preload="none" playsinline></video><figcaption>From massing model to animation</figcaption></figure></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 7. 3D modeling with AI, with Charrette</h3><p class="mut">Charrette builds editable models from a photo, sketch or CAD plan; then the review that must follow: scale, geometry, context, and whether the model is usable downstream. Pilot: site, terrain and amenity models for a new community site in a day instead of a week.</p></div>
+      <div class="clips"><figure><video src="media/clip-vase.mp4" poster="media/clip-vase.jpg" controls preload="none" playsinline></video><figcaption>Photo to SketchUp model with Charrette</figcaption></figure></div>
+    </div>
+    <div class="sess">
+      <div><h3>Power users, with time to use it</h3><p class="mut">One power user named in each region, with budgeted hours to practice on NOVA and Charrette, support their studio and bring requests to Applied Sciences.</p></div>
+      <div class="clips"></div>
+    </div>
+    <p class="out2"><b>Day 60, leadership receives:</b> pilot results for NOVA and Charrette in hours, cost and quality; both apps deployed to adopters; a power user in every region.</p>
+  </div></div>
+
+  <!-- 90 -->
+  <div class="band" style="background:var(--surf)"><div class="w">
+    <div class="phead"><span class="day">90</span><div><span class="kick">Days 61 to 90</span><h2>Custom tools and the firm roadmap</h2><p class="mut">Find the workflows worth automating, build the first tool, and agree on year one with leadership.</p></div></div>
+    <div class="sess">
+      <div><h3>Session 8. Coding with AI: from a useful idea to a tested small tool</h3><p class="mut">How a designer describes a tool in plain English, works through an AI draft and tests it. Out of this session comes RVi's tool backlog, ranked by hours saved. Likely first candidates: planting plan and entitlement checks, parking and grading layouts, amenity programming. Applied Sciences builds and maintains them.</p></div>
+      <div class="clips"><figure><video src="media/clip-custom-tools.mp4" poster="media/clip-custom-tools.jpg" controls preload="none" playsinline></video><figcaption>Custom tools from our own workflows</figcaption></figure><figure><video src="media/clip-citizen-dev.mp4" poster="media/clip-citizen-dev.jpg" controls preload="none" playsinline></video><figcaption>English is the new coding language</figcaption></figure><figure><video src="media/clip-terrain.mp4" poster="media/clip-terrain.jpg" controls preload="none" playsinline></video><figcaption>A grading tool built by prompting</figcaption></figure></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 9. AI agents: orchestration and supervision</h3><p class="mut">For power users only: workflows where agents carry out coordinated tasks, with permissions, checkpoints and human approval. Where agents are ready for RVi work, and where they are not.</p></div>
+      <div class="clips"></div>
+    </div>
+    <div class="sess">
+      <div><h3>Session 10. Leadership: the owner's implementation roadmap</h3><p class="mut">With the president and regional vice presidents: where to invest, who owns what, what to budget, how adopters are rewarded, and how results are judged. Includes a briefing on AI infrastructure, data centers and land use as a planning market.</p></div>
+      <div class="clips"><figure><video src="media/clip-labor.mp4" poster="media/clip-labor.jpg" controls preload="none" playsinline></video><figcaption>AI and labor</figcaption></figure></div>
+    </div>
+    <p class="out2"><b>Day 90, leadership receives:</b> the RVi AI playbook, the final AI policy and review ladder, the ranked tool backlog with the first tool delivered, and a year-one plan and budget.</p>
+  </div></div>
+
+  <!-- scorecard -->
+  <div class="band"><div class="w">
+    <div class="head"><span class="kick">How leadership keeps score</span><h2>Measures we report every month</h2></div>
     <table class="stack">
-      <thead><tr><th>Measure</th><th>What we track</th><th>Day 90 target</th></tr></thead>
+      <thead><tr><th>Measure</th><th>What we track</th><th>By day 90</th></tr></thead>
       <tbody>
-        <tr><td>Adoption</td><td>Staff using approved AI tools on billable work</td><td>Every region active, a power user in each</td></tr>
-        <tr><td>Time</td><td>Hours saved on render, modeling and review tasks in the pilots</td><td>Each pilot meets the threshold set before it started, or is stopped</td></tr>
-        <tr><td>Pursuits</td><td>Imagery delivered before interview or submittal</td><td>Applied Intelligence support on live pursuits in two regions</td></tr>
-        <tr><td>Risk</td><td>Tools reviewed for client data, copyright and licensure</td><td>Written policy, review ladder, tool register</td></tr>
-        <tr><td>Profile</td><td>Talks, articles and Insights posts naming RVi</td><td>First RVi AI story published</td></tr>
+        <tr><td>Fundamentals</td><td>Staff who completed sessions 1 to 4, live or recorded</td><td>Offered in every region</td></tr>
+        <tr><td>Adopters</td><td>Volunteers using NOVA, Charrette or approved assistants on real work</td><td>A power user in each region; no forced quota</td></tr>
+        <tr><td>Time</td><td>Hours saved in the NOVA and Charrette pilots</td><td>Each pilot meets the bar agreed before it started, or stops</td></tr>
+        <tr><td>Tools</td><td>Workflows ranked for custom tools; tools delivered</td><td>Backlog ranked, first tool in use</td></tr>
+        <tr><td>Risk</td><td>Tools reviewed for client data, copyright and licensure</td><td>Final policy, review ladder, tool register</td></tr>
       </tbody>
     </table>
   </div></div>
 
+  <!-- year one + public -->
   <div class="band dark"><div class="w">
-    <div class="head"><span class="kick">After day 90</span><h2>Year one</h2></div>
+    <div class="head"><span class="kick">After day 90</span><h2>Year one, and RVi in public</h2></div>
     <div class="g3">
-      <div class="st"><h3>Tools for each practice area</h3><p>Community Development, Hospitality + Entertainment, Public Places, and Campuses + Planning each get a tool built around how that group actually works.</p></div>
-      <div class="st"><h3>AI visioning as a service</h3><p>AI-assisted visioning sessions offered to RVi clients as part of Visioning + Brand Design, priced and delivered by the studios.</p></div>
-      <div class="st"><h3>A national voice</h3><p>RVi on the program at AI in Practice: Boulder 2027, ASLA and industry events, with RVi staff presenting their own results.</p></div>
+      <div class="st"><h3>Tools for each practice area</h3><p>Community Development, Hospitality + Entertainment, Public Places, and Campuses + Planning each get tools built around how they work, through Applied Sciences.</p></div>
+      <div class="st"><h3>Speaking and institutions</h3><p>We keep presenting at ASLA, CLARB and Trimble, and working with ASLA and universities such as Colorado State, now with RVi's name and RVi staff beside us.</p></div>
+      <div class="st"><h3>AI in Practice: Boulder 2027</h3><p>The same curriculum taught to the profession, with RVi people on the program. RVi is seen leading AI in landscape architecture, not following it.</p></div>
+    </div>
+    <div class="clips" style="margin-top:30px">
+      <figure><video src="media/clip-kelly.mp4" poster="media/clip-kelly.jpg" controls preload="none" playsinline></video><figcaption>Kelly Curl, CSU: where AI belongs in design</figcaption></figure>
+      <figure><video src="media/clip-closing.mp4" poster="media/clip-closing.jpg" controls preload="none" playsinline></video><figcaption>A return to the fundamentals</figcaption></figure>
     </div>
   </div></div>
 </section>
 
-<!-- ============ THE WORK ============ -->
-<section class="view" id="v-work">
-  <div class="band"><div class="w">
-    <div class="head"><span class="kick">Proof</span><h1>What we have built and put in people's hands</h1>
-      <p class="lead">Neither of us is a trained programmer. We direct AI to write the code, then test every tool on real projects, with written tests, version control and RVi IT review before anything is deployed. Below: our ASLA National 2026 session in full, then sixteen short clips from it.</p></div>
-    <div class="reel" style="margin-bottom:34px"><iframe src="https://www.youtube-nocookie.com/embed/iYZNCDQbhAQ" title="AI in Professional Practice, ASLA National 2026, full session" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-    <h2 style="margin-bottom:18px">Sixteen moments from the session</h2>
-    <div class="vids">
-      <figure><video src="media/clip-adapters.mp4" poster="media/clip-adapters.jpg" controls preload="none" playsinline></video><figcaption><b>We are adapters, not adopters</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-labor.mp4" poster="media/clip-labor.jpg" controls preload="none" playsinline></video><figcaption><b>AI and labor</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-llm.mp4" poster="media/clip-llm.jpg" controls preload="none" playsinline></video><figcaption><b>What a large language model actually is</b><span class="mut">Daniel Tal and Jenn Becker</span></figcaption></figure>
-      <figure><video src="media/clip-liability.mp4" poster="media/clip-liability.jpg" controls preload="none" playsinline></video><figcaption><b>If you use AI, the liability is on you</b><span class="mut">Jenn Becker</span></figcaption></figure>
-      <figure><video src="media/clip-tandem.mp4" poster="media/clip-tandem.jpg" controls preload="none" playsinline></video><figcaption><b>Human + AI, working in tandem</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-scaffolding.mp4" poster="media/clip-scaffolding.jpg" controls preload="none" playsinline></video><figcaption><b>AI builds the scaffolding</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-image-prompts.mp4" poster="media/clip-image-prompts.jpg" controls preload="none" playsinline></video><figcaption><b>Use AI to talk to AI</b><span class="mut">Jenn Becker</span></figcaption></figure>
-      <figure><video src="media/clip-drone.mp4" poster="media/clip-drone.jpg" controls preload="none" playsinline></video><figcaption><b>A drone shot from Google Earth</b><span class="mut">Jenn Becker</span></figcaption></figure>
-      <figure><video src="media/clip-kelly.mp4" poster="media/clip-kelly.jpg" controls preload="none" playsinline></video><figcaption><b>Where AI belongs in the design process</b><span class="mut">Kelly Curl, CSU</span></figcaption></figure>
-      <figure><video src="media/clip-animation.mp4" poster="media/clip-animation.jpg" controls preload="none" playsinline></video><figcaption><b>From massing model to animation</b><span class="mut">Jenn Becker</span></figcaption></figure>
-      <figure><video src="media/clip-citizen-dev.mp4" poster="media/clip-citizen-dev.jpg" controls preload="none" playsinline></video><figcaption><b>English is the new coding language</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-custom-tools.mp4" poster="media/clip-custom-tools.jpg" controls preload="none" playsinline></video><figcaption><b>Custom tools from our own workflows</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-terrain.mp4" poster="media/clip-terrain.jpg" controls preload="none" playsinline></video><figcaption><b>A grading tool built by prompting</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-vase.mp4" poster="media/clip-vase.jpg" controls preload="none" playsinline></video><figcaption><b>Photo to SketchUp model</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-roadmap.mp4" poster="media/clip-roadmap.jpg" controls preload="none" playsinline></video><figcaption><b>Find your person</b><span class="mut">Daniel Tal</span></figcaption></figure>
-      <figure><video src="media/clip-closing.mp4" poster="media/clip-closing.jpg" controls preload="none" playsinline></video><figcaption><b>A return to the fundamentals</b><span class="mut">Daniel Tal</span></figcaption></figure>
-    </div>
-  </div></div>
-
-  <div class="band" style="background:var(--surf)"><div class="w">
-    <div class="head"><span class="kick">The tool library</span><h2>Tools we own, and tools we have built for a firm</h2><p class="lead">Charrette, PlaceMaker and Urban Paint are ours and come with us. NOVA and the review bot belong to our current firm; they show what we would build new for RVi, on RVi's data.</p></div>
-    <div class="tools">
-      <div><span class="host">Ours: SketchUp, Revit, Civil 3D, Rhino, Blender</span><h3>Charrette</h3><p class="mut">Our AI modeling assistant. A prompt, photo or sketch becomes an editable native model, with a visible plan for every step.</p></div>
-      <div><span class="host">Built for our current firm</span><h3>NOVA</h3><p class="mut">An AI rendering app for concept imagery, designed and built by us, then taken over by firm IT for deployment across studios.</p></div>
-      <div><span class="host">Ours: SketchUp, Revit, AutoCAD</span><h3>PlaceMaker</h3><p class="mut">Commercial site-context app Daniel co-created: roads, buildings, terrain and aerials imported as clean geometry.</p></div>
-      <div><span class="host">Ours: SketchUp, Revit</span><h3>Urban Paint</h3><p class="mut">Street and streetscape generator Daniel co-created for fast urban design modeling.</p></div>
-      <div><span class="host">Ours: AutoCAD</span><h3>Aerial and scan to CAD</h3><p class="mut">Aerials and scanned plans turned into clean linework on a firm's own layer standards.</p></div>
-      <div><span class="host">Built for our current firm</span><h3>QA/QC review bot</h3><p class="mut">AI review of construction document sets for missing notes, conflicts and errors, ahead of the human check.</p></div>
-    </div>
-    <div class="shots" style="margin-top:28px">
-      <figure style="margin:0" class="st"><img src="media/ex-grading.jpg" alt="Grading tool cutting a path into terrain with retaining walls in red"><span class="mut">Grading tool: a path graded to slope with retaining walls flagged.</span></figure>
-      <figure style="margin:0" class="st"><img src="media/ex-parking.jpg" alt="Parametric parking tool over a site plan"><span class="mut">Parametric parking: stalls, islands and lights from a boundary and a few rules.</span></figure>
-      <figure style="margin:0" class="st"><img src="media/ex-workflow-coding.jpg" alt="Five step human and AI workflow diagram"><span class="mut">Our build method: human defines, AI drafts, human tests, both refine.</span></figure>
-    </div>
-  </div></div>
-
-  <div class="band"><div class="w g2" style="align-items:start">
-    <div class="st" style="gap:14px"><span class="kick">Advising other firms</span><h2>Consulting</h2>
-      <p>We teach AI adoption to design firms as a six-module program: fundamentals, image and video generation, 3D modeling with AI, custom tools, policy and liability, and firm strategy. It is the same playbook Applied Intelligence would run inside RVi, already tested on audiences across the profession.</p></div>
-    <div class="st" style="gap:14px"><span class="kick">Speaking</span><h2>The profession knows us</h2>
-      <table class="stack"><thead><tr><th>Year</th><th>Where</th></tr></thead><tbody>
-        <tr><td>2026</td><td>CLARB Annual Meeting keynote on AI opportunities and risks</td></tr>
-        <tr><td>2026</td><td>ASLA National: AI in Professional Practice, with Kelly A. Curl, CSU</td></tr>
-        <tr><td>2026</td><td>Trimble Dimensions, SketchUp 3D Summit, 3D Basecamp</td></tr>
-        <tr><td>2026</td><td>Landscape Architecture Magazine: "Your Mileage May Vary"</td></tr>
-        <tr><td>2026</td><td>ASLA webinar on AI and professional responsibility; Groundwork panel</td></tr>
-        <tr><td>2025</td><td>ASLA National, Twin States and Central States; AWFS Fair; LaBash</td></tr>
-      </tbody></table></div>
-  </div></div>
-</section>
-
-<!-- ============ TERMS ============ -->
+<!-- ============ OUR ASK ============ -->
 <section class="view" id="v-terms">
-  <div class="band"><div class="w">
-    <div class="head"><span class="kick">What we are looking for</span><h1>The terms that let Applied Intelligence work</h1>
-      <p class="lead">We are a team of two and we would join together. These are the terms that let us do the work above well, and keep doing it.</p></div>
-    <div class="ask">
-      <div><span class="n">1</span><h3>Full-time, remote from our Colorado homes</h3><p class="mut">Both of us full-time, working from home with flexible hours and agreed availability. In the Denver and Fort Collins studios when the work calls for it, and travel to every region as the program needs.</p></div>
-      <div><span class="n">2</span><h3>A significant pay increase</h3><p class="mut">Market compensation for a firm-wide, director-level technology role: a clear step above what we earn today, set against the value the program returns.</p></div>
-      <div><span class="n">3</span><h3>A bonus tied to results</h3><p class="mut">An annual bonus tied to measurable outcomes agreed with leadership at the start of each year: adoption, time saved and pursuits supported.</p></div>
-      <div><span class="n">4</span><h3>Titles that match the role</h3><p class="mut">Titles that let us speak for RVi with clients, vendors and the profession, such as Director and Associate Director of Applied Intelligence.</p></div>
-      <div><span class="n">5</span><h3>A program role, not a billable target</h3><p class="mut">Applied Intelligence is measured on what it delivers to the firm, with agreed project-support time, rather than on a utilization quota.</p></div>
-      <div><span class="n">6</span><h3>Our tools stay ours</h3><p class="mut">We keep ownership of the software we build for the profession, including Charrette, PlaceMaker and Urban Paint, and RVi uses all of it firm-wide at no cost. RVi's data, drawings, client work and RVi-specific tools stay RVi's. We would put both sides in writing at the start.</p></div>
-      <div><span class="n">7</span><h3>Room to consult, teach and speak</h3><p class="mut">Freedom to advise other firms on AI, teach, write, speak and run our conference, disclosed to RVi, with clear limits: no RVi clients, no competing design work, RVi information kept confidential.</p></div>
-      <div><span class="n">8</span><h3>Health insurance and a 401(k)</h3><p class="mut">Full health coverage and a 401(k) with a firm match, plus the usual professional dues, licensure and conference costs.</p></div>
-    </div>
-  </div></div>
-  <div class="band" style="background:var(--surf)"><div class="w g2" style="align-items:center">
-    <div class="st" style="gap:12px"><span class="kick">What RVi gets in return</span><h2>Two people, a full program</h2></div>
-    <div class="give st" style="gap:10px">
-      <p>A running AI program instead of a search for one, with clear roles: Daniel leads strategy, tool building and RVi's voice in the profession; Jenn leads research, training, adoption and visual production. A tool library that already exists. A national profile in AI for landscape architecture. And two people who have already done this once, inside a multi-office firm, and know where the mistakes are.</p>
-      <p class="mut">The specifics are a conversation. We would like to start with an hour with Paul and the leadership team.</p>
-    </div>
+  <div class="band"><div class="w g2" style="align-items:start">
+    <div class="head" style="margin:0"><span class="kick">What we hope for</span><h1>To make it work</h1>
+      <p class="lead">We join as a team of two. Simply put, this is what we would need.</p></div>
+    <ul class="asks">
+      <li>Full-time, working remotely from our Colorado homes, with flexible hours and travel as needed</li>
+      <li>A significant pay increase, with an annual bonus tied to agreed results</li>
+      <li>Director-level titles for Applied Sciences</li>
+      <li>A program role, not a billable-hours quota</li>
+      <li>We keep the tools we build for the profession, including NOVA and Charrette; RVi uses them free</li>
+      <li>Freedom to consult, teach and speak, disclosed to RVi and never competing with it</li>
+      <li>Health insurance and a 401(k)</li>
+    </ul>
   </div></div>
 </section>
 
@@ -474,11 +505,11 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 </section>
 </main>
 
-<footer><div class="w"><span>Applied Intelligence &nbsp;/&nbsp; Daniel Tal + Jenn Becker &nbsp;/&nbsp; Prepared for RVi Planning + Landscape Architecture</span><span>Rev 01 &nbsp;/&nbsp; December 2026 &nbsp;/&nbsp; Shared privately</span></div></footer>
+<footer><div class="w"><span>Applied Sciences &nbsp;/&nbsp; Daniel Tal + Jenn Becker &nbsp;/&nbsp; Prepared for RVi Planning + Landscape Architecture</span><span>Rev 01 &nbsp;/&nbsp; December 2026 &nbsp;/&nbsp; Shared privately</span></div></footer>
 
 <script>
 {
-  const views=["lab","plan","work","terms","people"];
+  const views=["lab","plan","terms","people"];
   const links=[...document.querySelectorAll("nav a")];
   const show=()=>{
     let h=location.hash.slice(1); if(!views.includes(h)) h="lab";
