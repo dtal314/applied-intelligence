@@ -210,6 +210,11 @@ nav a{position:relative;counter-increment:tab;padding-right:20px}
 nav a::after{content:counter(tab);position:absolute;top:5px;right:2px;width:16px;height:16px;border-radius:50%;font:700 .66rem/16px var(--body);text-align:center;color:#fff;background:var(--g)}
 nav a:nth-child(3n+2)::after{background:var(--t)}nav a:nth-child(3n)::after{background:var(--o)}
 nav a[aria-current=page]::after{box-shadow:0 0 0 2px #fff}
+.live-wrap{position:relative}
+.live{position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.68);color:#fff;font:700 .82rem var(--body);letter-spacing:.03em;text-transform:uppercase;padding:6px 12px 6px 10px;border-radius:999px;pointer-events:none}
+.live i{width:10px;height:10px;border-radius:50%;background:#e5312b;box-shadow:0 0 0 0 rgba(229,49,43,.7);animation:livepulse 1.6s ease-in-out infinite}
+@keyframes livepulse{0%{opacity:1;box-shadow:0 0 0 0 rgba(229,49,43,.6)}50%{opacity:.45;box-shadow:0 0 0 6px rgba(229,49,43,0)}100%{opacity:1;box-shadow:0 0 0 0 rgba(229,49,43,0)}}
+@media (prefers-reduced-motion:reduce){.live i{animation:none}}
 </style>
 </head>
 <body>
@@ -261,7 +266,7 @@ nav a[aria-current=page]::after{box-shadow:0 0 0 2px #fff}
     <div class="head"><span class="kick">Charrette and automated 3D modeling</span><h2>From a photo or survey to a working 3D model</h2>
       <p class="lead" style="max-width:none">Charrette and our modeling tools run inside SketchUp and turn the inputs RVi already has into models in minutes, not hours. Below, Charrette builds a downtown Fort Collins hotel from reference photos, floor by floor, in real time.</p>
       <a class="site-link" href="https://trycharrette.com" target="_blank" rel="noopener"><img src="media/trycharrette.jpg" alt="The trycharrette.com home page"><span><b>trycharrette.com</b><small>See Charrette and its gallery</small></span></a></div>
-    <figure class="feature" style="margin-bottom:0"><video src="media/charrette-hotel.mp4" poster="media/charrette-hotel.jpg" autoplay loop muted playsinline controls preload="metadata" aria-label="Charrette automatically modeling a four-story hotel in SketchUp"></video><figcaption>Charrette automated 3D modeling in SketchUp: the Fort Collins hotel built from reference photos, sped up</figcaption></figure>
+    <figure class="feature" style="margin-bottom:0"><div class="live-wrap"><span class="live" aria-hidden="true"><i></i>AI Modeling In Progress</span><video src="media/charrette-hotel.mp4" poster="media/charrette-hotel.jpg" autoplay loop muted playsinline controls preload="metadata" aria-label="Charrette automatically modeling a four-story hotel in SketchUp"></video></div><figcaption>Charrette automated 3D modeling in SketchUp: the Fort Collins hotel built from reference photos, sped up</figcaption></figure>
   </div></div>
 
 
