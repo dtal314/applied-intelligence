@@ -6,22 +6,24 @@
 <title>Studio for Design Intelligence</title>
 
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600..800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
 /* VOICE: direct, senior, addressed to RVi leadership; a proposal, not a brochure.
    IDEA: a landscape architect's phasing plan. The 30/60/90 is drawn as parcels built out in phases.
    PICTURE: our own work on video up top; the phasing plan on the plan tab.
-   COLOUR and TYPE: deep evergreen bands, white ground, one sun-gold accent; Archivo condensed heads, Source Sans body.
+   COLOUR and TYPE: RVi-family palette (petrol, teal, green, orange), white ground; Source Serif heads, Source Sans body.
    LAYOUT: sticky tab bar, one view per tab, wide single column with paired splits. */
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0c1714);--surf:light-dark(#f2f6f4,#13221e);--ink:light-dark(#122520,#e8f0ec);--mut:light-dark(#4f625c,#9db3ab);
-  --line:light-dark(#d5e0db,#28403a);--band:#12352d;--band2:#0d2822;--bink:#eef5f1;--bmut:#a9c6bb;--acc:light-dark(#0f6a52,#5fcaa5);--sun:#f0a531;
-  --disp:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Source Sans 3","Segoe UI",Arial,sans-serif}
+  --bg:light-dark(#ffffff,#0b1619);--surf:light-dark(#f1f1f1,#12232a);--ink:light-dark(#1d2a2f,#e8eff1);--mut:light-dark(#4a5a60,#9fb3b9);
+  --line:light-dark(#d8dee0,#28404a);--band:#00485c;--band2:#003a4a;--bink:#eef4f5;--bmut:#b4d0d6;--acc:light-dark(#00707a,#4fc3cf);--sun:#ef8a2f;--sunt:#f6a35e;
+  --head:light-dark(#00546a,#7fd0da);--g:light-dark(#4c7a2e,#8fc062);--t:light-dark(#007c87,#4fc3cf);--o:light-dark(#e0731e,#f6a35e);
+  --disp:"Source Serif 4",Georgia,serif;--body:"Source Sans 3","Segoe UI",Arial,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
-h1,h2,h3{font-family:var(--disp);margin:0;text-wrap:balance;font-stretch:88%}
+h1,h2,h3{font-family:var(--disp);margin:0;text-wrap:balance;color:var(--head);letter-spacing:-.01em}
+.dark h1,.dark h2,.dark h3{color:#fff}
 h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.04;font-weight:800}
 h2{font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.08;font-weight:750}
 h3{font-size:1.15rem;line-height:1.25;font-weight:700}
@@ -30,26 +32,28 @@ a{color:var(--acc)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .w{max-width:1200px;margin:0 auto;padding-inline:max(5vw,18px)}
 .band{padding-block:clamp(36px,5vw,72px)}
-.dark{background:var(--band);color:var(--bink)}.dark p,.dark .mut{color:var(--bmut)}.dark a{color:var(--sun)}
+.dark{background:var(--band);color:var(--bink)}.dark p,.dark .mut{color:var(--bmut)}.dark a{color:var(--sunt)}
 .mut{color:var(--mut)}.lead{font-size:1.18rem;color:var(--mut)}
 .head{display:flex;flex-direction:column;gap:12px;margin-bottom:30px}
-.kick{font-weight:600;color:var(--acc);font-size:.98rem}.dark .kick{color:var(--sun)}
+.kick{font-weight:600;color:var(--acc);font-size:.98rem}.dark .kick{color:var(--sunt)}
 .g2,.g3,.g4{display:grid;gap:26px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .st{display:flex;flex-direction:column;gap:10px}
 ul.l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 ul.l li{padding-left:18px;position:relative}ul.l li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--sun)}
 /* top bar */
-.top{position:sticky;top:0;z-index:5;background:var(--band2);color:var(--bink);border-bottom:1px solid #1f4a3f}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
 .top .w{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-block:10px}
-.brand{font-family:var(--disp);font-weight:800;font-size:1.2rem;font-stretch:85%;white-space:nowrap}
-.brand span{color:var(--sun)}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:700;font-size:1.12rem;color:var(--head);white-space:nowrap;line-height:1.05}
+.brand small{display:block;font:600 .78rem var(--body);color:var(--mut);letter-spacing:.02em}
+.mark{display:flex;align-items:flex-end;gap:1px;font:800 2rem/1 var(--body);letter-spacing:-.04em}
+.mark i{font-style:normal}.mark i:nth-child(1){color:var(--g)}.mark i:nth-child(2){color:var(--t)}.mark i:nth-child(3){color:var(--o)}
 nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
-nav a{color:var(--bmut);text-decoration:none;padding:10px 12px;border-radius:4px;font-weight:600;font-size:.98rem;min-height:44px;display:inline-flex;align-items:center}
-nav a:hover{color:var(--bink)}nav a[aria-current=page]{background:#1f4a3f;color:#fff}
+nav a{color:var(--mut);text-decoration:none;padding:10px 12px;border-radius:4px;font-weight:600;font-size:.98rem;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--head)}nav a[aria-current=page]{background:var(--band);color:#fff}
 .view{display:none}.view.on{display:block}
 /* hero */
 .hero .w{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:44px;align-items:center}
-.for{display:inline-block;background:var(--sun);color:#1b1505;font-weight:700;padding:5px 12px;border-radius:3px;font-size:.92rem;align-self:flex-start}
+.for{display:inline-block;background:var(--sun);color:#1d1205;font-weight:700;padding:5px 12px;border-radius:3px;font-size:.92rem;align-self:flex-start}
 .reel{position:relative;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .reel iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
 .cap{font-size:.86rem;color:var(--bmut);margin-top:10px}
@@ -167,9 +171,9 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <body>
 
 <header class="top"><div class="w">
-  <div class="brand">Studio for <span>Design Intelligence</span></div>
+  <div class="brand"><span class="mark" aria-hidden="true"><i>S</i><i>D</i><i>i</i></span><span>Studio for Design Intelligence<small>Daniel Tal + Jenn Becker</small></span></div>
   <nav aria-label="Pages">
-    <a href="#lab">The proposal</a>
+    <a href="#lab">Proposal</a>
     <a href="#plan">30 / 60 / 90</a>
     <a href="#terms">The Ask</a>
     <a href="#design">Modeling, Rendering and Animation</a>
@@ -293,28 +297,28 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="fig">
       <svg viewBox="0 0 1000 400" role="img" aria-label="Phasing plan. Days 1 to 30 fundamentals for everyone, days 31 to 60 NOVA and Charrette, days 61 to 90 custom tools and the firm roadmap, then year one.">
         <defs>
-          <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#cfe6dc" stroke-width="2" opacity=".25"/></pattern>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12352d"/><stop offset="1" stop-color="#1c4a3e"/></linearGradient>
+          <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#cfe3e6" stroke-width="2" opacity=".25"/></pattern>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00485c"/><stop offset="1" stop-color="#0b5a6e"/></linearGradient>
         </defs>
         <rect width="1000" height="400" fill="url(#sky)"/>
-        <path d="M0 330 C180 300 320 345 500 322 S820 300 1000 318 L1000 400 L0 400Z" fill="#0d2822"/>
-        <path d="M40 360 C260 330 420 368 620 346 S900 330 980 340" fill="none" stroke="#f0a531" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
-        <g font-family="Archivo, Arial Narrow, sans-serif" font-weight="800">
-          <path d="M60 300 L230 300 L250 120 L80 140Z" fill="#2c6b5a" stroke="#cfe6dc" stroke-width="2"/>
+        <path d="M0 330 C180 300 320 345 500 322 S820 300 1000 318 L1000 400 L0 400Z" fill="#003a4a"/>
+        <path d="M40 360 C260 330 420 368 620 346 S900 330 980 340" fill="none" stroke="#ef8a2f" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+        <g font-family="Source Serif 4, Georgia, serif" font-weight="800">
+          <path d="M60 300 L230 300 L250 120 L80 140Z" fill="#007c87" stroke="#cfe3e6" stroke-width="2"/>
           <path d="M60 300 L230 300 L250 120 L80 140Z" fill="url(#hatch)"/>
           <text x="155" y="232" text-anchor="middle" font-size="76" fill="#ffffff">30</text>
-          <text x="155" y="270" text-anchor="middle" font-size="20" font-weight="600" fill="#cfe6dc">Fundamentals</text>
-          <path d="M270 300 L470 300 L490 90 L290 110Z" fill="#3f8d6f" stroke="#cfe6dc" stroke-width="2"/>
+          <text x="155" y="270" text-anchor="middle" font-size="20" font-weight="600" fill="#cfe3e6">Fundamentals</text>
+          <path d="M270 300 L470 300 L490 90 L290 110Z" fill="#4c7a2e" stroke="#cfe3e6" stroke-width="2"/>
           <text x="380" y="218" text-anchor="middle" font-size="76" fill="#ffffff">60</text>
-          <text x="380" y="256" text-anchor="middle" font-size="20" font-weight="600" fill="#e6f3ed">NOVA + Charrette</text>
-          <path d="M510 300 L730 300 L750 60 L530 80Z" fill="#58b08a" stroke="#e6f3ed" stroke-width="2"/>
-          <text x="630" y="203" text-anchor="middle" font-size="76" fill="#0d2822">90</text>
-          <text x="630" y="241" text-anchor="middle" font-size="20" font-weight="600" fill="#0d2822">Custom tools</text>
-          <path d="M770 300 L950 300 L960 40 L790 56Z" fill="none" stroke="#f0a531" stroke-width="3" stroke-dasharray="10 8"/>
-          <text x="868" y="190" text-anchor="middle" font-size="60" fill="#f0a531">90+</text>
-          <text x="868" y="228" text-anchor="middle" font-size="20" font-weight="600" fill="#f0a531">AI platform</text>
+          <text x="380" y="256" text-anchor="middle" font-size="20" font-weight="600" fill="#e6f1f3">NOVA + Charrette</text>
+          <path d="M510 300 L730 300 L750 60 L530 80Z" fill="#a6c96a" stroke="#e6f1f3" stroke-width="2"/>
+          <text x="630" y="203" text-anchor="middle" font-size="76" fill="#003a4a">90</text>
+          <text x="630" y="241" text-anchor="middle" font-size="20" font-weight="600" fill="#003a4a">Custom tools</text>
+          <path d="M770 300 L950 300 L960 40 L790 56Z" fill="none" stroke="#ef8a2f" stroke-width="3" stroke-dasharray="10 8"/>
+          <text x="868" y="190" text-anchor="middle" font-size="60" fill="#ef8a2f">90+</text>
+          <text x="868" y="228" text-anchor="middle" font-size="20" font-weight="600" fill="#ef8a2f">AI platform</text>
         </g>
-        <g fill="#f0a531"><circle cx="155" cy="318" r="7"/><circle cx="380" cy="318" r="7"/><circle cx="630" cy="318" r="7"/><circle cx="868" cy="318" r="7"/></g>
+        <g fill="#ef8a2f"><circle cx="155" cy="318" r="7"/><circle cx="380" cy="318" r="7"/><circle cx="630" cy="318" r="7"/><circle cx="868" cy="318" r="7"/></g>
       </svg>
     </div>
   </div></div>
@@ -344,28 +348,28 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <p class="lead">Training does not replace the studio. Staff use NOVA, Charrette and AI assistants for early concepts and everyday tasks. Final imagery, animation, 3D models, custom tools and every new technology still come through us, so quality, data security and licensure stay protected.</p></div>
     <div class="fig">
       <svg viewBox="0 0 1000 300" role="img" aria-label="Pipeline diagram. Project teams in nine states use AI for early concepts and send requests to the Studio for Design Intelligence, which produces final imagery, models, tools and vetted technology for projects and pursuits. Adopters send workflow ideas back to the studio.">
-        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#f0a531"/></marker></defs>
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ef8a2f"/></marker></defs>
         <g font-family="Source Sans 3, Segoe UI, sans-serif">
-          <rect x="20" y="60" width="270" height="180" rx="10" fill="#2c6b5a"/>
-          <text x="155" y="100" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="24" fill="#fff">Project teams</text>
-          <text x="155" y="128" text-anchor="middle" font-size="17" fill="#e6f3ed">9 states, every studio</text>
-          <text x="155" y="168" text-anchor="middle" font-size="16" fill="#e6f3ed">AI assistants, research, writing</text>
-          <text x="155" y="192" text-anchor="middle" font-size="16" fill="#e6f3ed">NOVA and Charrette for early concepts</text>
-          <rect x="365" y="30" width="270" height="240" rx="10" fill="#12352d" stroke="#f0a531" stroke-width="3"/>
-          <text x="500" y="72" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="22" fill="#f0a531">Design Intelligence</text>
-          <text x="500" y="112" text-anchor="middle" font-size="17" fill="#e6f3ed">Final imagery and animation</text>
-          <text x="500" y="140" text-anchor="middle" font-size="17" fill="#e6f3ed">3D models and drone capture</text>
-          <text x="500" y="168" text-anchor="middle" font-size="17" fill="#e6f3ed">Custom tools</text>
-          <text x="500" y="196" text-anchor="middle" font-size="17" fill="#e6f3ed">New technology vetted</text>
-          <text x="500" y="224" text-anchor="middle" font-size="17" fill="#e6f3ed">Policy, training, support</text>
-          <rect x="710" y="60" width="270" height="180" rx="10" fill="#58b08a"/>
-          <text x="845" y="110" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="24" fill="#0d2822">Projects + pursuits</text>
-          <text x="845" y="150" text-anchor="middle" font-size="17" fill="#0d2822">Visioning, entitlements,</text>
-          <text x="845" y="174" text-anchor="middle" font-size="17" fill="#0d2822">client meetings, interviews</text>
-          <path d="M295 130 L358 130" stroke="#f0a531" stroke-width="4" marker-end="url(#ar)"/>
+          <rect x="20" y="60" width="270" height="180" rx="10" fill="#007c87"/>
+          <text x="155" y="100" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="800" font-size="24" fill="#fff">Project teams</text>
+          <text x="155" y="128" text-anchor="middle" font-size="17" fill="#e6f1f3">9 states, every studio</text>
+          <text x="155" y="168" text-anchor="middle" font-size="16" fill="#e6f1f3">AI assistants, research, writing</text>
+          <text x="155" y="192" text-anchor="middle" font-size="16" fill="#e6f1f3">NOVA and Charrette for early concepts</text>
+          <rect x="365" y="30" width="270" height="240" rx="10" fill="#00485c" stroke="#ef8a2f" stroke-width="3"/>
+          <text x="500" y="72" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="800" font-size="22" fill="#ef8a2f">Design Intelligence</text>
+          <text x="500" y="112" text-anchor="middle" font-size="17" fill="#e6f1f3">Final imagery and animation</text>
+          <text x="500" y="140" text-anchor="middle" font-size="17" fill="#e6f1f3">3D models and drone capture</text>
+          <text x="500" y="168" text-anchor="middle" font-size="17" fill="#e6f1f3">Custom tools</text>
+          <text x="500" y="196" text-anchor="middle" font-size="17" fill="#e6f1f3">New technology vetted</text>
+          <text x="500" y="224" text-anchor="middle" font-size="17" fill="#e6f1f3">Policy, training, support</text>
+          <rect x="710" y="60" width="270" height="180" rx="10" fill="#a6c96a"/>
+          <text x="845" y="110" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="800" font-size="24" fill="#003a4a">Projects + pursuits</text>
+          <text x="845" y="150" text-anchor="middle" font-size="17" fill="#003a4a">Visioning, entitlements,</text>
+          <text x="845" y="174" text-anchor="middle" font-size="17" fill="#003a4a">client meetings, interviews</text>
+          <path d="M295 130 L358 130" stroke="#ef8a2f" stroke-width="4" marker-end="url(#ar)"/>
           <text x="326" y="118" text-anchor="middle" font-size="14" fill="var(--mut)">requests</text>
-          <path d="M640 150 L703 150" stroke="#f0a531" stroke-width="4" marker-end="url(#ar)"/>
-          <path d="M358 205 L295 205" stroke="#f0a531" stroke-width="4" stroke-dasharray="6 6" marker-end="url(#ar)"/>
+          <path d="M640 150 L703 150" stroke="#ef8a2f" stroke-width="4" marker-end="url(#ar)"/>
+          <path d="M358 205 L295 205" stroke="#ef8a2f" stroke-width="4" stroke-dasharray="6 6" marker-end="url(#ar)"/>
           <text x="326" y="232" text-anchor="middle" font-size="14" fill="var(--mut)">tools, training</text>
         </g>
       </svg>
@@ -448,27 +452,27 @@ footer .w{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="fig" style="margin-bottom:26px">
       <svg viewBox="0 0 1000 430" role="img" aria-label="Platform diagram. Custom interfaces for principals, administration and studios sit on top of an RVi AI server running custom tools and AI agents. The server connects to Claude, ChatGPT and Codex under firm accounts, to private in-house models, and to RVi's existing software. Everything sits inside RVi IT's security boundary.">
         <g font-family="Source Sans 3, Segoe UI, sans-serif">
-          <rect x="10" y="10" width="980" height="410" rx="14" fill="none" stroke="#f0a531" stroke-width="2.5" stroke-dasharray="10 8"/>
-          <text x="30" y="40" font-size="16" font-weight="600" fill="#f0a531">Inside RVi IT's security boundary</text>
-          <g font-family="Archivo, sans-serif" font-weight="800" font-size="20" text-anchor="middle">
-            <rect x="60" y="58" width="270" height="70" rx="8" fill="#58b08a"/><text x="195" y="91" fill="#0d2822">Principals</text>
-            <rect x="365" y="58" width="270" height="70" rx="8" fill="#58b08a"/><text x="500" y="91" fill="#0d2822">Administration</text>
-            <rect x="670" y="58" width="270" height="70" rx="8" fill="#58b08a"/><text x="805" y="91" fill="#0d2822">Studios</text>
+          <rect x="10" y="10" width="980" height="410" rx="14" fill="none" stroke="#ef8a2f" stroke-width="2.5" stroke-dasharray="10 8"/>
+          <text x="30" y="40" font-size="16" font-weight="600" fill="#ef8a2f">Inside RVi IT's security boundary</text>
+          <g font-family="Source Serif 4, Georgia, serif" font-weight="800" font-size="20" text-anchor="middle">
+            <rect x="60" y="58" width="270" height="70" rx="8" fill="#a6c96a"/><text x="195" y="91" fill="#003a4a">Principals</text>
+            <rect x="365" y="58" width="270" height="70" rx="8" fill="#a6c96a"/><text x="500" y="91" fill="#003a4a">Administration</text>
+            <rect x="670" y="58" width="270" height="70" rx="8" fill="#a6c96a"/><text x="805" y="91" fill="#003a4a">Studios</text>
           </g>
-          <g font-size="15" text-anchor="middle" fill="#0d2822">
+          <g font-size="15" text-anchor="middle" fill="#003a4a">
             <text x="195" y="114">dashboards, reports</text><text x="500" y="114">HR, proposals, operations</text><text x="805" y="114">NOVA, Charrette, custom tools</text>
           </g>
-          <g stroke="#f0a531" stroke-width="3"><path d="M195 128 V160"/><path d="M500 128 V160"/><path d="M805 128 V160"/></g>
-          <rect x="60" y="160" width="880" height="96" rx="10" fill="#12352d"/>
-          <text x="500" y="200" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="25" fill="#f0a531">RVi AI server</text>
-          <text x="500" y="230" text-anchor="middle" font-size="17" fill="#e6f3ed">custom administrative software and tools, AI agents, firm sign-in, logs and data that stay with RVi</text>
-          <g stroke="#f0a531" stroke-width="3"><path d="M195 256 V290"/><path d="M500 256 V290"/><path d="M805 256 V290"/></g>
-          <g font-family="Archivo, sans-serif" font-weight="800" font-size="19" text-anchor="middle">
-            <rect x="60" y="290" width="270" height="110" rx="8" fill="#2c6b5a"/><text x="195" y="325" fill="#fff">Claude and Codex</text>
-            <rect x="365" y="290" width="270" height="110" rx="8" fill="#2c6b5a"/><text x="500" y="325" fill="#fff">Private in-house models</text>
-            <rect x="670" y="290" width="270" height="110" rx="8" fill="#2c6b5a"/><text x="805" y="325" fill="#fff">RVi's existing software</text>
+          <g stroke="#ef8a2f" stroke-width="3"><path d="M195 128 V160"/><path d="M500 128 V160"/><path d="M805 128 V160"/></g>
+          <rect x="60" y="160" width="880" height="96" rx="10" fill="#00485c"/>
+          <text x="500" y="200" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="800" font-size="25" fill="#ef8a2f">RVi AI server</text>
+          <text x="500" y="230" text-anchor="middle" font-size="17" fill="#e6f1f3">custom administrative software and tools, AI agents, firm sign-in, logs and data that stay with RVi</text>
+          <g stroke="#ef8a2f" stroke-width="3"><path d="M195 256 V290"/><path d="M500 256 V290"/><path d="M805 256 V290"/></g>
+          <g font-family="Source Serif 4, Georgia, serif" font-weight="800" font-size="19" text-anchor="middle">
+            <rect x="60" y="290" width="270" height="110" rx="8" fill="#007c87"/><text x="195" y="325" fill="#fff">Claude and Codex</text>
+            <rect x="365" y="290" width="270" height="110" rx="8" fill="#007c87"/><text x="500" y="325" fill="#fff">Private in-house models</text>
+            <rect x="670" y="290" width="270" height="110" rx="8" fill="#007c87"/><text x="805" y="325" fill="#fff">RVi's existing software</text>
           </g>
-          <g font-size="15" text-anchor="middle" fill="#e6f3ed">
+          <g font-size="15" text-anchor="middle" fill="#e6f1f3">
             <text x="195" y="352">Anthropic Claude, OpenAI</text><text x="195" y="374">ChatGPT and Codex, firm accounts</text>
             <text x="500" y="352">for work that must never</text><text x="500" y="374">leave RVi's network</text>
             <text x="805" y="352">project, accounting and file</text><text x="805" y="374">systems, connected to AI</text>
